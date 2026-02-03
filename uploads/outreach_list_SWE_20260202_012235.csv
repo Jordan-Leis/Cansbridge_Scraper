@@ -1,0 +1,141 @@
+Name,Email,Current Position,Current Company,LinkedIn Profile,heuristic_score,llm_confidence,llm_reasoning,achievement,is_faang,is_startup,email_subject,email_body
+Ganesha Thirumurthi,ganesha.ashoka@gmail.com,Software Engineer,Startup ,https://www.linkedin.com/in/ganesha-thirumurthi-b9518583/,0.8,95,"The profile explicitly states ""Software Engineer"" as their current position. Previous experience at Microsoft further solidifies this assessment.",Working as a Software Engineer at a Startup after experience at Microsoft.,True,True,Cansbridge → Startup ,"Hi Ganesha Thirumurthi,
+
+Fellow Cansbridge alum here (2026 cohort)! I wanted to reach out as I'm exploring opportunities in the SWE space and noticed you're at a Startup after your time at Microsoft - that's awesome.
+
+I'm particularly interested in hearing about your experience transitioning from a big tech company to a startup environment.
+
+Would you be open to a quick 20-minute coffee chat sometime in the next few weeks? Here's my Calendly link: [Insert Calendly link here].
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Jasmine Wang,mailto:jasminewang2025@gmail.com,Co-founder and CEO,https://www.readtrellis.com/,https://www.linkedin.com/in/jasmine-wang/,0.4,85,"While currently CEO, Jasmine's past experience includes Software Engineering at Lyft Level 5, Data Science at Square, and research internships at OpenAI and Microsoft Research, indicating a strong technical background. Her co-founding roles in AI-related startups further solidify this.","Co-founding and serving as CEO of Copysmith.ai, an AI-powered content creation platform.",True,True,Cansbridge → https://www.readtrellis.com/,"Hi Jasmine Wang,
+
+Fellow Cansbridge alum here - Jordan from the 2026 cohort! I'm reaching out because I'm incredibly impressed by your journey in the SWE space.
+
+I was particularly fascinated to learn about your experience co-founding and leading Copysmith.ai - a truly impressive feat!
+
+I'm currently navigating my own career path in SWE and would love to pick your brain about your experiences, especially regarding building companies. Would you be open to a quick 20-minute virtual coffee chat sometime in the next few weeks?
+
+Here's my Calendly link if you're interested: [Insert Calendly Link Here]
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Vlad Nek,nvlad717@gmail.com,Software Developer ,Rheinmetall Defence,https://www.linkedin.com/in/vladnek/,0.9000000000000001,95,"The profile clearly states the person is a Software Developer with a Software Engineering degree and past experience in similar roles. Rheinmetall Defence, while not FAANG, is a well-known company, slightly increasing confidence.",Works as a Software Developer at Rheinmetall Defence.,True,False,Cansbridge → Rheinmetall Defence,"Hi Vlad Nek,
+
+As a fellow Cansbridge Fellow (2026 cohort!), I wanted to reach out. I noticed you're a Software Developer at Rheinmetall Defence – congrats on the awesome role!
+
+I'm also interested in pursuing a career in SWE, and would love to hear about your experience.
+
+Would you be open to a quick 20-minute virtual coffee chat sometime in the next couple of weeks? Here's my Calendly link: [Insert Calendly Link Here]
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Andrei Lyskov,andreilyskov@gmail.com,Data scientist ,Apple,https://www.linkedin.com/in/andreilyskov/,0.7000000000000001,95,"The profile explicitly states the current position as 'Data Scientist' at Apple, which falls under technical roles. Past experience at IBM and internships are also relevant.",Current role as a Data Scientist at Apple.,True,False,Cansbridge → Apple,"Hi Andrei Lyskov,
+
+Fellow Cansbridge alum here - Jordan from the 2026 cohort. I'm reaching out because I'm currently exploring different paths within SWE and would love to hear about your experience.
+
+Congrats on landing the Data Scientist role at Apple - that's seriously impressive!
+
+I'd be grateful for the chance to pick your brain about your career journey and your insights on the data science field. Would you be open to a quick 20-minute virtual coffee chat sometime in the next few weeks?
+
+Here's my Calendly link if you're interested: [Insert Calendly Link Here]
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Sabrina Smai,sabrinasms@hotmail.ca,Software Engineer,Microsoft,https://www.linkedin.com/in/sabrinasmai/,0.7000000000000001,95,"The profile explicitly states 'Software Engineer' at Microsoft, indicating a direct role in software engineering. Working at Microsoft further increases confidence.",Working as a Software Engineer at Microsoft.,True,False,Cansbridge → Microsoft,"Hi Sabrina Smai,
+
+Fellow Cansbridge alum here - Jordan (2026 cohort)! I'm reaching out because I'm also interested in pursuing a career in SWE.
+
+Congrats on your role at Microsoft! That's seriously impressive.
+
+I'd love to hear about your experience and pick your brain about breaking into the field. Would you be open to a quick 20-minute virtual coffee chat sometime in the next few weeks?
+
+Here's my Calendly link: [Insert Calendly Link Here]
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Ishika Mittal,ishika.mittal@mail.utoronto.ca,SDE,Amazon,https://www.linkedin.com/in/ishika-mittal1202/,0.7000000000000001,95,"The current position is listed as ""SDE"", which is a direct abbreviation for Software Development Engineer. Working at Amazon further increases confidence.",The role as a Software Development Engineer at Amazon is an impressive achievement.,True,False,Cansbridge → Amazon,"Hi Ishika Mittal,
+
+Fellow Cansbridge alum here! I'm Jordan (2026 cohort) reaching out because I'm exploring Software Engineering opportunities and would love to learn from your experience.
+
+Huge congrats on landing your role as an SDE at Amazon - that's seriously impressive!
+
+I'd be grateful for the chance to chat about your journey in SWE and any advice you might have. Would you be open to a quick 20-minute virtual coffee sometime next week? Here's my Calendly link: [Insert Calendly Link Here]
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Mathurah Ravigulan,mathurah.ravigulan@gmail.com,Design Engineer,Netflix,,0.5,95,"The profile includes roles like 'Product Engineering Intern' and 'Eng @Shopify,' indicating software development experience, and 'Design Engineer' at Netflix, which is often a technically focused role involving software, UI/UX and other applications. The numerous internships at prominent tech companies, as well as experience with Product positions at tech companies support that role is technical.",Design Engineer at Netflix,True,False,Cansbridge → Netflix,"Hi Mathurah Ravigulan,
+
+As a fellow Cansbridge alum (2026 cohort!), I'm reaching out to connect and learn more about your experiences in the SWE world. Congrats on landing your role as a Design Engineer at Netflix, that's awesome!
+
+I'm currently exploring different career paths within software engineering and would love to hear about your journey, particularly your experiences at Netflix.
+
+Would you be open to a quick 20-minute virtual coffee chat sometime in the next few weeks? Here's my Calendly link: [Insert Calendly Link Here]
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Angelina Fomina,angelina.fomina@gmail.com,,Facebook/OculusVR,https://www.linkedin.com/in/angelina-fomina-6341501b/,0.30000000000000004,70,"Working at Facebook/OculusVR increases the likelihood of a technical role, despite the Commerce degree. Commerce graduates can transition into tech roles, especially with on-the-job training.",Likely involved in developing or maintaining software for Facebook/OculusVR products given the company and potential role.,True,False,Cansbridge → Facebook/OculusVR,"Hi Angelina Fomina,
+
+Fellow Cansbridge alum here (2026 cohort)! I'm reaching out because I saw you're at Facebook/OculusVR, and I'd love to hear about your experience there.
+
+I've been following the work Oculus has been doing, especially on the software side, and it looks like you're right in the middle of some really innovative stuff.
+
+I'm keen to learn more about your journey in SWE and would be grateful if you could spare 20 minutes for a virtual coffee chat. Would love to pick your brain about navigating the industry. My availability is [insert meeting link].
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Vivek Chachcha,chachchav@gmail.com,Product Technology Manager,Google New York,https://www.linkedin.com/in/vivek-chachcha/,0.30000000000000004,75,"A 'Product Technology Manager' at Google likely requires a strong technical background and involves managing technical products or teams, potentially encompassing software development or engineering aspects. Being at Google in this role further supports this.",Working at Google New York as a Product Technology Manager.,True,False,Cansbridge → Google New York,"Hi Vivek Chachcha,
+
+Fellow Cansbridge alum here! I'm Jordan (2026 cohort) reaching out because I'm really interested in learning more about your path into Product Technology Management.
+
+It's awesome to see you're working as a Product Technology Manager at Google New York - congrats on that!
+
+I'm currently exploring different areas within SWE and would love to grab a quick 20-minute coffee chat sometime to hear more about your experience. Would you be open to a quick chat? Here's my Calendly link: [Insert Calendly Link].
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Irenaeus Wong,irenaeusw@gmail.com,Machine Learning Intern - Battery Materials Cell Formation,Rivian LLC,LinkedIn.com/in/irenaeus-Wong,0.30000000000000004,95,"The current role is a Machine Learning Intern, which falls under technical roles. Previous role as Junior Applications Developer further confirms this.",Machine Learning Intern - Battery Materials Cell Formation at Rivian LLC,True,False,Cansbridge → Rivian LLC,"Hi Irenaeus Wong,
+
+Fellow Cansbridge friend here! I'm Jordan, a 2026 Fellow, and wanted to reach out since I’m exploring opportunities in SWE, and Rivian is super interesting.
+
+Congrats on landing the Machine Learning Intern role at Rivian, especially in Battery Materials Cell Formation - that sounds like cutting-edge work!
+
+I'd love to chat with you about your experiences and any advice you might have for someone navigating the SWE landscape. Would you be open to a quick 20-minute virtual coffee sometime?
+
+Here's a link to my Calendly if you're interested: [Insert Calendly Link Here]
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"
+Freeman Jiang,freeman.jiang.ca@gmail.com,Software Engineering Intern,Curvegrid,,0.5,95,The profile explicitly states 'Software Engineering Intern' and includes related past roles. Computer Science degree strengthens the likelihood.,Co-Founder @ Agora Labs (shows entrepreneurial initiative and technical skill),False,True,Fellow Cansbridge Alum - University of Waterloo Connection,"Hi Freeman Jiang,
+
+Fellow Cansbridge 2026 alum here, Jordan! I'm reaching out because I'm always keen to connect with other Cansbridge folks in the SWE space.
+
+I noticed you're a Software Engineering Intern at Curvegrid and co-founded Agora Labs - really impressive!
+
+I'd love to grab a quick 20-minute virtual coffee to hear more about your experiences and learn about your path. Would you be open to chatting sometime next week? Here's my Calendly link: [Insert Calendly Link Here]
+
+Here's my calendar: https://calendly.com/jordan-jay-leis/30min
+
+Best,
+Jordan"

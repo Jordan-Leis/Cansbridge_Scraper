@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cansbridge Alumni Outreach Tool</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+                <h1>Cansbridge Alumni Outreach</h1>
+            </div>
+            <p class="tagline">Find and connect with alumni in your target field</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Step 1: Upload & Configure -->
+            <div id="step-upload" class="step active">
+                <div class="card">
+                    <h2>Configure Your Search</h2>
+
+                    <form id="upload-form" enctype="multipart/form-data">
+                        <!-- CSV Upload -->
+                        <div class="form-group">
+                            <label for="csv-files">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="17 8 12 3 7 8"></polyline>
+                                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                                </svg>
+                                Upload Alumni CSV Files
+                            </label>
+                            <input type="file" id="csv-files" name="csv_files" multiple accept=".csv" required>
+                            <p class="help-text">You can upload multiple CSV files - duplicates will be removed
+                                automatically</p>
+                        </div>
+
+                        <!-- API Key -->
+                        <div class="form-group">
+                            <label for="api-key">Gemini API Key</label>
+                            <input type="password" id="api-key" name="api_key" placeholder="AIza..." required>
+                            <p class="help-text">Get your free API key at <a
+                                    href="https://makersuite.google.com/app/apikey" target="_blank">Google AI Studio</a>
+                            </p>
+                        </div>
+
+                        <!-- Personal Info -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="your-name">Your Name</label>
+                                <input type="text" id="your-name" name="your_name" value="Jordan" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="your-cohort">Your Cohort</label>
+                                <input type="text" id="your-cohort" name="your_cohort" value="2024" required>
+                            </div>
+                        </div>
+
+                        <!-- Meeting Link -->
+                        <div class="form-group">
+                            <label for="meeting-link">Meeting Booking Link</label>
+                            <input type="url" id="meeting-link" name="meeting_link"
+                                placeholder="https://calendly.com/yourname" required>
+                        </div>
+
+                        <!-- Target Field -->
+                        <div class="form-group">
+                            <label for="target-field">Target Career Field</label>
+                            <select id="target-field" name="target_field" required>
+                                <option value="SWE">Software Engineering (SWE)</option>
+                            </select>
+                        </div>
+
+                        <!-- Advanced Settings -->
+                        <details class="advanced-settings">
+                            <summary>Advanced Settings</summary>
+
+                            <div class="form-group">
+                                <label for="heuristic-threshold">Heuristic Filter Threshold (0-1)</label>
+                                <input type="number" id="heuristic-threshold" name="heuristic_threshold" value="0.2"
+                                    min="0" max="1" step="0.1">
+                                <p class="help-text">Lower = more candidates passed to LLM (higher quality results)</p>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="llm-threshold">LLM Confidence Threshold (0-1)</label>
+                                <input type="number" id="llm-threshold" name="llm_confidence_threshold" value="0.75"
+                                    min="0" max="1" step="0.05">
+                                <p class="help-text">Higher = more strict filtering (better quality matches)</p>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="max-results">Max Results to Process</label>
+                                <input type="number" id="max-results" name="max_results" value="100" min="1" max="500">
+                                <p class="help-text">Process more candidates with 2.5 Flash (60 RPM rate limit)</p>
+                            </div>
+                        </details>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn-primary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M21 12a9 9 0 0 1-9 9m9-9a9 9 0 0 0-9-9m9 9H3m9 9a9 9 0 0 1-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9">
+                                </path>
+                            </svg>
+                            Start Processing
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Step 2: Processing -->
+            <div id="step-processing" class="step">
+                <div class="card">
+                    <h2>Processing Alumni Data...</h2>
+
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div id="progress-fill" class="progress-fill"></div>
+                        </div>
+                        <p id="progress-text" class="progress-text">Initializing...</p>
+                        <p id="progress-percent" class="progress-percent">0%</p>
+                    </div>
+
+                    <div id="processing-stats" class="stats-grid">
+                        <!-- Stats will be populated via JS -->
+                    </div>
+
+                    <p class="help-text" style="text-align: center; margin-top: 2rem;">
+                        ⏱️ This may take a few minutes depending on the number of alumni.<br>
+                        Gemini 2.5 Flash: ~60 requests per minute
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 3: Results -->
+            <div id="step-results" class="step">
+                <div class="card">
+                    <h2>🎉 Results Ready!</h2>
+
+                    <div id="results-stats" class="stats-grid">
+                        <!-- Stats will be populated via JS -->
+                    </div>
+
+                    <div class="results-actions">
+                        <button id="download-btn" class="btn-primary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Download CSV
+                        </button>
+                        <button id="restart-btn" class="btn-secondary">
+                            Start New Search
+                        </button>
+                    </div>
+
+                    <div id="results-preview" class="results-preview">
+                        <h3>Preview (First 10 Results)</h3>
+                        <div id="preview-list"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Built for Cansbridge Fellows | Powered by Google Gemini</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,3109 @@
+{
+  "avantage ventures_2011": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "peking university law school_2011": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Peking University Law School is China's oldest and a leading institution for legal education, offering comprehensive legal programs and influencing legal development.",
+    "relevant_fields": [
+      "NGO",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 1904, it is the oldest law school in China and was one of only two law departments to survive the Cultural Revolution. Its students have notably influenced policy, such as the 2003 proposal that led to the revocation of the Measures of Custody and Repatriation for Urban Vagrants and Beggars."
+  },
+  "quest international trade ltd._2011": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Quest International Trade Ltd. was a Hong Kong-based international trading and sourcing company that specialized in procuring customized industrial products globally and eliminating risks associated with offshore manufacturing.",
+    "relevant_fields": [
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "The company filed an annual return made up to August 25, 2011, and a first Gazette notice for compulsory strike-off was issued on August 28, 2012, indicating its dissolution around that time."
+  },
+  "odeko_current": {
+    "industry": "tech",
+    "tier": "unicorn",
+    "description": "Odeko is an all-in-one operations and technology partner that provides supply chain management, mobile ordering, payments, inventory, financing, and insurance solutions for independent coffee shops and food businesses.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance",
+      "Operations"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2019, Odeko has raised over $296 million in funding and achieved a $700 million valuation in a Series C round in 2024. The company has made several acquisitions, including Butter Insurance (2025), Atlanta Coffee Supply Group (2025), Six Degrees Coffee (2025), Dairy Distributing (2025), and District Distribution (2026). CEO Dane Atkinson previously served as CEO of Squarespace. Odeko grew from zero revenue in 2020 to over $150 million in annual revenue."
+  },
+  "macquarie securities group_2011": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Macquarie Group is a global financial services group offering diverse services including asset management, banking, advisory, and risk and capital solutions across various markets.",
+    "relevant_fields": [
+      "Finance",
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 0.95,
+    "notable": "In 2011, Macquarie Bank Limited was granted a Hong Kong banking licence and Macquarie acquired the Utility Metering Services (OnStream) business in the UK."
+  },
+  "kelly yang project ltd_2011": {
+    "industry": "other",
+    "tier": "established",
+    "description": "The Kelly Yang Project LTD, founded in 2005, was an established education company in 2011 offering after-school writing, debating, English enrichment, private tutoring, and admissions counseling services.",
+    "relevant_fields": [
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Named 'Second Best Small Education Company in the World' in 2010; Kelly Yang chaired the Harvard Book Prize in Hong Kong and served as a board member of the Harvard Club of Hong Kong in 2011."
+  },
+  "really.com_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "REALLY.com is a privacy-focused telecommunications company developing a decentralized mobile network and phone service to offer secure, affordable, and community-driven wireless connectivity.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2022 by Adam Lyons, who also founded the unicorn TheZebra.com. The company raised an $18 million seed round in February 2023, noted as the largest telecommunications seed round in U.S. history. REALLY has also partnered with T-Mobile for nationwide 5G and 4G LTE coverage."
+  },
+  "adsale exhibition services ltd_2011": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Adsale Exhibition Services Ltd. was a leading Hong Kong-based international trade media group and exhibition organizer in Asia Pacific in 2011, organizing over 20 trade fairs and conferences annually and engaging in online and print media.",
+    "relevant_fields": [
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Established in 1978 by Stanley Chu, Adsale was a pioneer in organizing exhibitions in mainland China and became the first exhibition organizer in Asia Pacific to attain ISO 9002 quality management certification in 1996. They became a UFI (Global Association of the Exhibition Industry) member in 2006, with seven of their exhibitions, including CHINAPLAS, receiving UFI endorsement."
+  },
+  "thorsteinssons llp_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Thorsteinssons LLP is Canada's largest and only national law firm practicing exclusively in taxation law, offering comprehensive tax planning, litigation, and advisory services to a diverse clientele worldwide.",
+    "relevant_fields": [
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1964, Thorsteinssons LLP is Canada's largest law firm specializing exclusively in tax and has been consistently recognized as a leading national tax law firm, earning multiple 'Canadian Tax Firm of the Year' awards."
+  },
+  "boc international (china) limited_2011": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "BOC International (China) Limited is a Chinese financial institution offering a comprehensive range of investment banking, securities brokerage, asset management, and financial advisory services.",
+    "relevant_fields": [
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Established in Shanghai on February 28, 2002, it is a wholly-owned subsidiary of Bank of China. By 2010, the company became a key player in underwriting Initial Public Offerings (IPOs). In 2011, its parent company, Bank of China, was designated a Global Systemically Important Bank."
+  },
+  "dezan shira & associates / asia briefing ltd._2011": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Dezan Shira & Associates is a pan-Asian professional services firm providing legal, tax, accounting, HR, and business advisory services to foreign investors in Asia, with Asia Briefing Ltd. as its subsidiary publishing arm for business intelligence and research.",
+    "relevant_fields": [
+      "Consulting",
+      "Finance",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Dezan Shira & Associates was founded in 1992 in Hong Kong and Shenzhen, and Asia Briefing Ltd. was established as its subsidiary in 1999; by 2011, the firm had several hundred staff across over 20 offices throughout China, ASEAN, and India, and was recognized as a leading firm in the region."
+  },
+  "creasians_2011": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "Creasians",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "daimler northeast asia parts trading & services_2012": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Daimler Northeast Asia Parts Trading & Services (DPTS) was responsible for the after-sales parts logistics and distribution of genuine spare parts for Mercedes-Benz passenger cars, vans, and trucks across China.",
+    "relevant_fields": [
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Established in 2008; awarded VDA 6.2 and ISO 9001 certificates in 2010; certified as Corporate Class AA by Chinese customs in early 2013."
+  },
+  "life of robin sim_current": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "wison group_2012": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Wison Group is an engineering, procurement, and construction (EPC) firm specializing in energy and high-technology sectors, with its Wison Engineering subsidiary listed on the Hong Kong Stock Exchange in 2012.",
+    "relevant_fields": [
+      "Engineering",
+      "Project Management",
+      "Construction Management",
+      "Procurement",
+      "Consulting",
+      "Research & Development"
+    ],
+    "confidence": 1.0,
+    "notable": "Wison Engineering, a segment of the group, was listed on the Hong Kong Stock Exchange in December 2012. In 2012, Wison Offshore & Marine was awarded a contract to build the world's first floating LNG liquefaction, regasification, and storage unit (FLRSU). Also in 2012, Wison Engineering partnered with Shell Global Solutions for hybrid gasification technology, and received the Gold Key for top quality by Sabic for an overseas EPC project."
+  },
+  "sinotech group; www.sinotechgroup.com.cn_2012": {
+    "industry": "other",
+    "tier": "established",
+    "description": "In 2012, SinoTech Group was an established Chinese manufacturer specializing in various types of construction machinery, including small wheel loaders and concrete pumps.",
+    "relevant_fields": [
+      "Other"
+    ],
+    "confidence": 0.9,
+    "notable": "The parent company, SINOTECH, was founded in 1992 with over 600 employees. The 'SinoTech Group' brand for overseas business was officially established in 2013."
+  },
+  "facebook/oculusvr_current": {
+    "industry": "tech",
+    "tier": "faang",
+    "description": "Meta Platforms, Inc. is a global technology conglomerate known for its social media platforms (Facebook, Instagram, WhatsApp) and its significant investment in developing the metaverse through its Reality Labs division, which produces virtual and augmented reality hardware and software.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Data Science",
+      "Hardware Engineering",
+      "UX/UI Design",
+      "3D Art",
+      "Content Creation",
+      "Research"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2004 as TheFacebook, Inc., later renamed Facebook, Inc., and then Meta Platforms, Inc. in October 2021 to reflect a strategic shift towards the metaverse. Acquired Oculus VR in 2014. Reality Labs (formerly Oculus VR) is Meta's division responsible for VR/AR hardware and software, including the Meta Quest headsets. Meta is considered a 'Big Tech' company, often grouped with FAANG companies. Other key acquisitions include Instagram (2012) and WhatsApp (2014/2015). The Reality Labs division has accumulated over $80 billion in operating losses since late 2020 as of January 2026. Meta is heavily investing in and integrating AI across its products, including AI glasses."
+  },
+  "cathay pacific catering services_2012": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Cathay Pacific Catering Services was a leading airline catering company in Hong Kong in 2012, a wholly-owned subsidiary of Cathay Pacific Airways, providing inflight meals and logistics services for multiple international carriers.",
+    "relevant_fields": [],
+    "confidence": 1.0,
+    "notable": "Established in 1967 as Air Caterers Ltd, it became a wholly-owned subsidiary of Cathay Pacific in 1992 and was renamed Cathay Pacific Catering Services. In 2010, it produced approximately 60,000 meals per day, operating one of the world's largest and most sophisticated flight kitchens. The company was ISO 9001 certified since 1999 and ISO 14000 accredited since 1996. It reported higher profits in the first half of 2012 compared to the first half of 2011."
+  },
+  "element ai toronto_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Element AI was a Canadian artificial intelligence company focused on transforming AI research into real-world business solutions before being acquired by ServiceNow.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2016, Element AI was acquired by ServiceNow for approximately US$230 million in January 2021, and is no longer an independent entity. It previously achieved a valuation of $600-$700 million, approaching unicorn status. Element AI had established a Toronto office in 2018. It was co-founded by Yoshua Bengio, a renowned figure in machine learning."
+  },
+  "hkust_2012": {
+    "industry": "other",
+    "tier": "established",
+    "description": "The Hong Kong University of Science and Technology (HKUST) is a public research university established in 1991, known for its strong focus on science, technology, engineering, and business.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 1991. Its Kellogg-HKUST EMBA program was ranked No. 1 globally by the Financial Times for the fourth consecutive year in 2012. In 2012, HKUST was ranked No. 1 in Greater China in Computer Science, Electrical Engineering, and Chemical Engineering by QS Subject Rankings. The university also achieved the highest success rate in the competitive 2012 General Research Fund exercise. It was placed top in the global QS Top 50 Under 50 in 2012."
+  },
+  "china galaxy securities_2012": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "China Galaxy Securities is a Chinese state-owned brokerage and investment bank providing integrated financial services including securities brokerage, wealth management, and investment banking.",
+    "relevant_fields": [
+      "Finance",
+      "Consulting",
+      "SWE"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded on January 26, 2007, from the merger of securities operations of several major financial institutions; debuted on the Stock Exchange of Hong Kong in May 2013, raising US$1.1 billion."
+  },
+  "td bank financial group_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "TD Bank Group is a Canadian multinational banking and financial services corporation offering a wide range of personal, commercial, and wholesale banking services to over 28 million customers worldwide.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "TD Bank Group was formed on February 1, 1955, through the merger of The Bank of Toronto (founded 1855) and The Dominion Bank (founded 1869). It is one of Canada's 'Big Five' banks and was the largest bank in Canada by total assets and market capitalization in 2021. TD Bank Group has expanded significantly through acquisitions, including Canada Trust in 2000, Banknorth in 2005, and Commerce Bancorp in 2008 to form TD Bank, N.A. in the U.S. It was designated a global systemically important bank by the Financial Stability Board in 2019 and ranked 43rd in the Forbes Global 2000 in 2023. Recently, TD Bank has announced plans to close 51 branches in 13 states as part of its strategy to grow its digital business. The company has also faced regulatory issues concerning anti-money-laundering regulations, with potential penalties of up to $2 billion."
+  },
+  "advertising_2012": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Advertising, Inc. is a digital performance agency that specializes in lead generation, audience targeting, traffic acquisition, and campaign management for B2B partners.",
+    "relevant_fields": [
+      "Growth",
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 0.7,
+    "notable": "Advertising, Inc. (Adinc) is described as an industry-leading data provider and strategical B2B partner with over 20 years of experience, indicating its establishment by 2012."
+  },
+  "toronto international film festival_current": {
+    "industry": "ngo",
+    "tier": "established",
+    "description": "The Toronto International Film Festival (TIFF) is a major international non-profit cultural organization that hosts one of the world's most prestigious annual film festivals and operates the year-round TIFF Lightbox cultural center.",
+    "relevant_fields": [
+      "NGO",
+      "Growth",
+      "Finance",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1976 as the 'Festival of Festivals' by Bill Marshall, Dusty Cohl, and Henk Van der Kolk, TIFF is recognized as one of the 'Big Five' film festivals globally. Its People's Choice Award is a significant indicator of future Academy Award success."
+  },
+  "f-secure (r&d internet security)_2013": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "F-Secure was a global cybersecurity company in 2013, headquartered in Helsinki, Finland, that developed and sold security and content cloud products for various devices.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded as Data Fellows in 1988, rebranded to F-Secure in 1999, and celebrated its 25th anniversary in 2013. In 2013, it launched F-Secure Lokki, Younited by F-Secure, and F-Secure FREEDOME. F-Secure also received the highest points in a Mobile AV-Test in March 2013."
+  },
+  "rwth aachen university_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "RWTH Aachen University is a leading public research university in Germany, renowned for its excellence in science, engineering, and technology with a strong focus on research and industry collaboration.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1870, it is the largest technical university in Germany and a member of the German Universities of Excellence and TU9."
+  },
+  "schneider electric_2013": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Schneider Electric is a French multinational corporation specializing in energy management and automation digital solutions for homes, buildings, data centers, infrastructure, and industries.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1836, Schneider Electric was a Fortune Global 500 company and a component of the Euro Stoxx 50 stock market index in 2013. Notable acquisitions before 2013 include APC (American Power Conversion) in 2007 and a joint purchase of Areva's transmission and distribution businesses with Alstom in 2010."
+  },
+  "immigration, refugees, and citizenship canada_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Immigration, Refugees and Citizenship Canada (IRCC) is a federal department of the Government of Canada responsible for immigration, refugee protection, and Canadian citizenship, including the issuance of travel documents.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "NGO",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "IRCC was established in 1994 and, as of 2022, had approximately 10,248 employees and an annual budget of $3.6 billion CAD."
+  },
+  "beijing computational science research centre_2013": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Beijing Computational Science Research Center (CSRC) is a multidisciplinary fundamental research organization established in 2009 under the China Academy of Engineering Physics (CAEP), focusing on computational science across various scientific and engineering disciplines.",
+    "relevant_fields": [
+      "SWE"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in August 2009, CSRC operates as a fundamental research organization under the China Academy of Engineering Physics (CAEP) and positions itself as a center of excellence in computational science research, including the development of computational algorithms and software, and housing a supercomputer."
+  },
+  "onova, inoki bathhouse, poker player_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Onova is an innovation consultancy and product studio that helps Fortune 500 companies foster innovation through sprints, hackathons, and proprietary software, including an AI poker coach.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Works with Fortune 500 companies and is developing 'Poker GBT,' the world's first AI poker coach."
+  },
+  "cic data consulting_2013": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Contemporary Information Corporation (CIC) provided data solutions and predictive public record data, offering risk mitigation solutions and powering SaaS platforms for the rental housing, banking, and insurance industries.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 1986."
+  },
+  "j & k scientific (biochemical research)_2013": {
+    "industry": "other",
+    "tier": "established",
+    "description": "J&K Scientific LLC is a global manufacturer and distributor of chemicals, reagents, and laboratory equipment for scientific research and industrial applications, founded in 1992.",
+    "relevant_fields": [
+      "Growth",
+      "Consulting",
+      "Other"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 1992, J&K Scientific was recognized as a 'High Technology Enterprise' by the Chinese Ministry of Science and Technology and positioned itself as a world leader in the supply and manufacture of chemical products, serving over 250,000 customers worldwide. The company is also ISO 9001 certified."
+  },
+  "sinopec ltd._2013": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Sinopec Ltd. is a Chinese state-owned, integrated energy and chemical company engaged in the exploration, production, refining, and sale of petroleum, natural gas, and petrochemical products globally.",
+    "relevant_fields": [
+      "Finance",
+      "SWE"
+    ],
+    "confidence": 0.95,
+    "notable": "In 2013, Sinopec made several significant acquisitions, including agreeing to pay $1.5 billion for its parent company's overseas oil and gas-producing assets and acquiring a 33% stake in Apache Corporation's oil and gas business in Egypt for $3.1 billion. It also acquired Marathon Oil Corp's Angolan offshore oil and gas field for $1.52 billion."
+  },
+  "messagepoint_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Messagepoint is a leading provider of AI-powered customer communications management (CCM) software that helps large enterprises create, manage, and optimize personalized communications across various print and digital channels.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 1998 as Prinova Corp., rebranded to Messagepoint Inc. in 2017. It has raised $17M in funding and is recognized with multiple awards, including being named a 2025 SPARK Matrix Technology Leader in Customer Communication Management, and a winner of the 2025 BIG Innovation Awards for its AI-powered translation capabilities."
+  },
+  "nova founders (ventures)_2013": {
+    "industry": "finance",
+    "tier": "startup",
+    "description": "Nova Founders Capital was a London-based venture capital firm and business incubator founded in 2012, focused on building, investing in, and acquiring internet and financial technology companies.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2012 by Mads Faurholt-Jorgensen, Raphael Strauch, and Stefan Bruun, who had previous experience launching operations for Groupon and were global partners at Rocket Internet. The firm specialized in financial technology and internet technologies related to financial services. In September 2014, it secured significant funding of $50 million from Pacific Century Group to launch online financial services companies."
+  },
+  "rbc ventures_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "RBC Ventures is the innovation and venture capital arm of the Royal Bank of Canada, focused on building, acquiring, and investing in technology platforms and startups across various sectors to solve real-world problems.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2017, RBC Ventures merged with RBCx in September 2022 and now operates under the RBCx brand as the tech banking and innovation arm of RBC. It has completed 3 acquisitions, with the most recent being 'Founded' in September 2020. It owns and operates a portfolio of tech companies, including Dr.Bill, Mydoh, Houseful, and Ownr."
+  },
+  "career international_2013": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Career International was a leading human resources service provider in China, offering talent solutions such as executive search, recruitment process outsourcing (RPO), flexible staffing, and HR consulting.",
+    "relevant_fields": [
+      "Consulting",
+      "SWE"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 1996, pioneered RPO services in China in 2005, and in 2013 was recognized as a top HR service provider and for recruiting technology innovation in China."
+  },
+  "alpha labs_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "AlphaLab is a nationally ranked technology startup accelerator in Pittsburgh, Pennsylvania, providing funding, mentorship, and resources across software, hardware, life sciences, and robotics sectors to early-stage tech founders.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Established in 2008 as one of the first accelerators in the U.S. and among the first ten worldwide, AlphaLab is a subsidiary of Innovation Works. It offers specialized tracks in Software, Hardware (AlphaLab Gear), Life Sciences (AlphaLab Health), and Robotics (Robotics Factory). AlphaLab provides up to $100,000 in funding for a 2% equity stake to participating companies. It has invested in over 250 companies, resulting in $1.3 billion in follow-on funding, over 20 exits, and two unicorn companies (The Zebra and Formation Bio)."
+  },
+  "cppib_2013": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "CPPIB is a professional investment management organization that invests the funds of the Canada Pension Plan to help ensure its long-term financial sustainability for Canadian contributors and beneficiaries.",
+    "relevant_fields": [
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded by an Act of Parliament in 1997; Managed $183.3 billion in assets as of March 31, 2013; It was the largest single-purpose pool of capital in Canada and ranked among the world's 10 largest retirement funds; Made significant global investments in fiscal 2013, including a debt agreement with Formula One Group and an acquisition of Suddenlink Communications; Mark Wiseman became President & CEO on July 1, 2012."
+  },
+  "cppib_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "CPPIB (CPP Investments) is a Canadian Crown corporation that professionally manages and invests the funds of the Canada Pension Plan globally across diverse asset classes to ensure its long-term sustainability for over 22 million Canadians.",
+    "relevant_fields": [
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded by an Act of Parliament in December 1997, CPPIB manages over C$777 billion in assets as of September 30, 2025, making it one of the world's largest investors in private equity. It was recognized by the World Bank in 2002 for its governance model and was the first pension fund to offer a Green Bond in 2018. Headquartered in Toronto, it has a global presence with offices in major financial hubs worldwide. Recent reports highlight scrutiny regarding its climate commitments and ongoing investments in fossil fuels."
+  },
+  "baker tilly thailand (finance)_2013": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Baker Tilly Thailand is a full-service accountancy practice and a member of Baker Tilly International, offering audit, tax, accounting, corporate finance, and business advisory services.",
+    "relevant_fields": [
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Established in Thailand in 1997 as Ferrier Hodgson, an insolvency specialist firm, and rebranded to Baker Tilly Corporate Advisory Services in 2003, expanding its service offerings."
+  },
+  "gocardless_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "GoCardless is a global bank payment company that provides solutions for businesses to collect recurring and one-off payments directly from customer bank accounts through direct debit, real-time payments, and open banking.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2011 by Hiroki Takeuchi, Matt Robinson, and Tom Blomfield. It achieved unicorn status in 2020 with a valuation of $2.1 billion as of February 2022. GoCardless acquired open banking provider Nordigen in 2022 and Nuapay. In December 2025, Dutch fintech Mollie announced an agreement to acquire GoCardless for \u20ac1.1 billion, with the deal expected to finalize mid-2026. The company reported reaching profitability for the first time in Q1 FY25 (April-June 2025)."
+  },
+  "urbanatomy media_2013": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "Urbanatomy Media",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "mosaic manufacturing_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Mosaic Manufacturing is a Toronto-based company founded in 2014 that provides multi-material 3D printing technology and automated additive manufacturing solutions for industrial applications.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2014 by Chris Labelle, Derek Vogt, and Mitch Debora. Raised a total funding of $20.6M USD (equivalent to $28M CAD) over two rounds, with the latest being a Series A round on September 18, 2024. Key products include the Palette line and the Array system, which launched in early 2023."
+  },
+  "ymca_2013": {
+    "industry": "ngo",
+    "tier": "established",
+    "description": "The YMCA is a global non-profit organization focused on youth development, healthy living, and social responsibility, offering a wide range of community programs and services worldwide.",
+    "relevant_fields": [
+      "NGO",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in London on June 6, 1844, by George Williams. Basketball was invented by YMCA employee James Naismith in 1891, and volleyball by YMCA instructor William G. Morgan in the 1890s. The World YMCA gained special consultative status with the United Nations Economic and Social Council in 1947. Henry Dunant, an early proponent, helped found the Red Cross and won the first Nobel Peace Prize in 1910."
+  },
+  "marsh canada limited_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Marsh Canada Limited is the Canadian subsidiary of Marsh, a global leader in insurance broking and risk management, providing industry-focused brokerage, consulting, and claims advocacy services to clients.",
+    "relevant_fields": [
+      "Finance",
+      "Consulting",
+      "SWE"
+    ],
+    "confidence": 1.0,
+    "notable": "Marsh Canada Limited is a wholly owned subsidiary of Marsh McLennan, a global professional services firm which rebranded to Marsh in January 2026 and changed its NYSE ticker from MMC to MRSH. Marsh McLennan has a history spanning over 150 years and reported a total revenue of $27.0 billion for 2025. The company is also investing in AI and digital infrastructure."
+  },
+  "dematic international trading ltd. (material handling/logistics); wilson group (engineering procurement/constructions)_2013": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "ogilvy & mather_2013": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Ogilvy & Mather was a global advertising, marketing, and public relations agency, part of the WPP Group, renowned for its brand-building strategies and work with major international clients.",
+    "relevant_fields": [
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded by David Ogilvy in 1948; became Ogilvy & Mather in 1964 after a merger. Acquired by WPP Group in 1989. Recognized as Cannes Lions Network of the Year from 2012-2015 and EFFIEs World's Most Effective Agency in 2012 and 2013. Known for pioneering the concept of \"branding\" and for iconic campaigns for clients such as American Express, Dove, IBM, and Rolls-Royce."
+  },
+  "intuit_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Intuit is an American multinational business software company specializing in financial software, known for products such as TurboTax, QuickBooks, Credit Karma, and Mailchimp, serving approximately 100 million customers worldwide.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 1983 by Scott Cook and Tom Proulx. Key acquisitions include ChipSoft (TurboTax) in 1993, Credit Karma ($7.1 billion) in 2020, and Mailchimp ($12 billion) in 2021. The company consistently ranks on Fortune's '100 Best Companies to Work For', placing #14 in 2023, and has shifted to a Cloud/SaaS model, now focusing on an AI-driven expert platform with products like Intuit Assist."
+  },
+  "aon-cofco insurance brokers co. ltd._2014": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Aon-COFCO Insurance Brokers Co. Ltd. was a Sino-foreign joint venture established in 2003, providing insurance and reinsurance brokerage along with risk management consulting services in China.",
+    "relevant_fields": [
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 0.95,
+    "notable": "Aon-COFCO was the first foreign company granted an insurance brokerage license by the China Insurance Regulatory Commission in 2003. It was a joint venture between Aon plc and COFCO Group Co., Ltd.. By 2013, it was considered the top global insurance broker in China."
+  },
+  "john st._current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "john st. is a Canadian creative agency offering advertising, design, and strategic communication services to a diverse portfolio of clients.",
+    "relevant_fields": [
+      "Product",
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2001, john st. was acquired by WPP in 2013 and is recognized as one of Canada's leading agencies. They are also known for creating viral parody content like 'Pink Ponies' and 'jane st.'"
+  },
+  "suzhou mega plastic ltd. co._2014": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Suzhou Mega Plastics Co., Ltd. was an established Chinese manufacturer of PVC and TPE plastic compounds for applications like cable and wire sheathing and medical tubing.",
+    "relevant_fields": [
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2002, the company had over 10 years of industry experience by 2014 and was certified with ISO9001 and UL."
+  },
+  "essence securites co.ltd._2014": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Essence Securities Co. Ltd. was a comprehensive Chinese security and commodity services firm, offering brokerage, consulting, financial advisory, underwriting, and asset management services, with a significant presence in Hong Kong by 2014 through its subsidiary Essence International.",
+    "relevant_fields": [
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in August 2006, Essence Securities acquired China Southern Securities (Hong Kong) Limited in 2009 and established Essence International Financial Holdings Limited (EIFH) as its overseas subsidiary. By 2014, EIFH was an active player in the Hong Kong market, notably acting as joint bookrunner and joint lead manager for two IPOs on the Main Board of the Hong Kong Stock Exchange in March 2014. The company also received 'The Best Hong Kong Securities Broker Award by Tencent' in 2010, 2011, and 2012."
+  },
+  "fortune consulting_2014": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Fortune Consulting was an independent consulting organization, founded in 1994, specializing in IT/Telecom planning, financial and management expertise, and telecom expense management based in Eatontown, New Jersey.",
+    "relevant_fields": [
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.6,
+    "notable": "Founded in 1994."
+  },
+  "prequel_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Prequel is a community-driven problem detection and management platform that helps engineering teams build and run more reliable cloud applications through AI-enhanced detection.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2023; emerged from stealth in December 2024 with a $3.3 million seed funding round; co-founders are former engineering leaders from Elastic, Mandiant (acquired by Google), and the National Security Agency (NSA)."
+  },
+  "alpha founders_2014": {
+    "industry": "finance",
+    "tier": "startup",
+    "description": "Alpha Founders Capital is a Bangkok-based venture capital firm founded in 2014, investing in high-growth companies across consumer, fintech, SaaS, cleantech, and industry 4.0 sectors in Southeast Asia.",
+    "relevant_fields": [
+      "Finance",
+      "Consulting",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2014 in Bangkok, Thailand, as a venture capital firm and family office."
+  },
+  "snyk_current": {
+    "industry": "tech",
+    "tier": "unicorn",
+    "description": "Snyk is a developer security platform that helps organizations find and fix security vulnerabilities across custom code, open-source dependencies, containers, and cloud infrastructure, leveraging AI-powered insights.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2015, Snyk achieved unicorn status in 2020 and was valued at $8.5 billion as of January 2026. Notable acquisitions include DeepCode (2020), Fugue (2022), Probely (2024), and Invariant Labs (2025). Snyk was recognized on the Forbes Cloud 100 in 2020 and 2021, and named a leader in the 2023 Gartner Magic Quadrant for Application Security Testing."
+  },
+  "publicis group s.a_2014": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Publicis Groupe S.A. is a French multinational advertising and public relations company that provides marketing, communications, and digital business transformation services worldwide.",
+    "relevant_fields": [
+      "Growth",
+      "Consulting",
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1926 by Marcel Bleustein-Blanchet. In 2014, Publicis Groupe's planned merger with Omnicom Group Inc. was not pursued. The company announced the acquisition of Sapient for $3.7 billion in November 2014, a move aimed at accelerating its digital transformation capabilities and increasing digital revenues to over 50% of its total, ahead of its 2018 plan. Publicis Groupe also formed a strategic partnership with Adobe in September 2014 to launch the Publicis Groupe Always-On Platform\u2122. In 2014, Publicis Groupe won 208 Lions at the Cannes Lions Festival and was named the Most Effective Holding Company of the year at the North American EFFIE Awards."
+  },
+  "google singapore_current": {
+    "industry": "tech",
+    "tier": "faang",
+    "description": "Google Singapore serves as the Asia-Pacific headquarters for Google LLC, focusing on internet services, digital advertising, cloud computing, and consumer technology.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance",
+      "Marketing",
+      "Data Science",
+      "Operations"
+    ],
+    "confidence": 1.0,
+    "notable": "Established in 2006, Google Singapore is the Asia-Pacific headquarters, hosts significant data center and Cloud infrastructure with over US$5 billion invested, and has supported over 150 Singaporean startups in generative AI."
+  },
+  "longxin group_2014": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Longxin Construction Group Co., Ltd. was an established Chinese conglomerate in 2014, with diversified operations in general contracting construction, real estate development, industrial production, and research and design.",
+    "relevant_fields": [
+      "Consulting",
+      "Finance",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 1958, Longxin Construction Group Co., Ltd. had received multiple \"Luban Prizes\" (China national best quality prize) by 2014. It was also recognized as one of China's top 500 private enterprises and top 60 contracting enterprises."
+  },
+  "guestbnb_current": {
+    "industry": "other",
+    "tier": "startup",
+    "description": "Guestbnb is a short-term rental management company based in Toronto with operations in Vancouver, Toronto, and Montreal, offering services to Airbnb hosts to manage their properties and maximize earnings.",
+    "relevant_fields": [
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in Toronto and operates in major Canadian cities (Vancouver, Toronto, Montreal)."
+  },
+  "mother goose venture developers_2014": {
+    "industry": "other",
+    "tier": "unknown",
+    "description": "No information was found regarding a company named Mother Goose Venture Developers in 2014.",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": "null"
+  },
+  "nudge.ai_current": {
+    "industry": "tech",
+    "tier": "acquired",
+    "description": "Nudge.ai was a Toronto-based relationship intelligence platform that leveraged AI to help sales professionals build and nurture customer relationships before its acquisition by Affinity in 2020.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Acquired by Affinity on March 11, 2020, for its technology and a majority of its product and engineering team. The company was founded in 2014 by Paul Teshima and Steven Woods and had raised $5M in funding."
+  },
+  "zhong tou tian di_2014": {
+    "industry": "consulting",
+    "tier": "startup",
+    "description": "Zhong Tou Investments Service Co., Ltd. was established in 2013, providing international investment consulting and services for petrochemical, mining, and medical engineering projects.",
+    "relevant_fields": [
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.6,
+    "notable": "Established in 2013 and quickly engaged in international trade, investment, and financing projects across various countries."
+  },
+  "citibank_2014": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Citibank, a subsidiary of Citigroup, was a global diversified financial services holding company in 2014, offering a broad range of financial products and services to consumers, corporations, governments, and institutions worldwide.",
+    "relevant_fields": [
+      "Finance",
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1812 as City Bank of New York; in 2014, Citigroup announced it would exit retail banking in 11 markets and sold 41 branches in Texas; faced a $3.8 billion charge in 2014 related to a mortgage settlement; received the largest amount of TARP funding during the 2008 financial crisis."
+  },
+  "skylight_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Skylight is a consumer technology company that creates products like digital photo frames and smart calendars to connect families and improve family life.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance",
+      "Design"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2014, Skylight was bootstrapped to over $100M in annual revenue before securing $15 million in debt financing in August 2023 and a $50 million loan in April 2025; its Skylight Frame is the top-selling digital picture frame on Amazon, and the company has over 5 million users."
+  },
+  "evergrande group_2014": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Evergrande Group in 2014 was a leading Chinese property development company, founded in 1996, with extensive real estate projects across numerous cities and growing diversification into other sectors like mineral water and agriculture.",
+    "relevant_fields": [
+      "Finance",
+      "Growth",
+      "Agriculture"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 1996 by Hui Ka Yan; listed on the Hong Kong Stock Exchange in 2009; ranked as the No. 1 property developer in China by turnover in the first half of 2014; launched its mineral water brand 'Evergrande Spring' and announced expansion into agriculture in 2014; Alibaba bought a 50% stake in Guangzhou Evergrande F.C. from Evergrande Real Estate Group Ltd. in June 2014."
+  },
+  "ibm beijing_2015": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "IBM Beijing was part of International Business Machines Corporation, a multinational technology and consulting company providing hardware, software, and services, with a focus in 2015 on cognitive solutions and cloud platforms.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "In 2015, IBM announced major acquisitions including Merge Healthcare, Cleversafe, and digital assets from The Weather Company; its employees also created the film 'A Boy and His Atom'."
+  },
+  "apple_current": {
+    "industry": "tech",
+    "tier": "faang",
+    "description": "Apple Inc. is a global technology company that designs, manufactures, and markets consumer electronics, software, and online services, including the iPhone, Mac, and App Store.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance",
+      "Design"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded on April 1, 1976, by Steve Jobs, Steve Wozniak, and Ronald Wayne. Apple is one of the world's most valuable companies by market capitalization, valued at over $4 trillion as of October 2025. Notable acquisitions include NeXT Software (1996), which led to Steve Jobs' return, Siri (2010), and Beats Electronics (2014)."
+  },
+  "golden gate ventures_2015": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Golden Gate Ventures is a Singaporean venture capital firm founded in 2011, specializing in early-stage technology startups across Southeast Asia.",
+    "relevant_fields": [
+      "Finance",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2011 by Vinnie Lauria, Jeffrey Paine, and Paul Bragiel, it was among the earliest VC firms to target Southeast Asia's tech sector. In 2015, the firm launched its second fund, which aimed for $50 million and initially closed at $35 million, attracting investors like Temasek and Facebook co-founder Eduardo Saverin."
+  },
+  "startup_current": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "vanitee_2015": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Vanitee was a Singapore-based online marketplace and booking platform connecting users with independent beauty and wellness service professionals.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2014, the company raised S$5 million (US$3.5 million) in funding by December 2015 from investors including Ivan Lee, @cosme, Luxasia, and Robert Yap. It also acquired Blucarrott in November 2015."
+  },
+  "marshallzehr_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "MarshallZehr Group provides customized construction and development financial solutions for real estate developers, operating as a mortgage brokerage and administrator in Canada.",
+    "relevant_fields": [
+      "SWE",
+      "Finance",
+      "Legal",
+      "Administration",
+      "Business Development"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2008, MarshallZehr has committed over $4 billion in capital across more than 380 projects and developed an in-house enterprise technology platform for its operations. The company was also involved as a private lender in a notable case with the non-profit Jake's House, which later faced insolvency and an OPP investigation related to provincial funding."
+  },
+  "alliance for financial inclusion_2015": {
+    "industry": "ngo",
+    "tier": "established",
+    "description": "The Alliance for Financial Inclusion (AFI) is a global network of financial policymakers and regulators from developing and emerging countries working to advance financial inclusion through peer learning and policy development.",
+    "relevant_fields": [
+      "NGO",
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2008, AFI received a $35 million grant from the Bill & Melinda Gates Foundation, and by 2015, it had 95 member institutions from 81 countries. In 2015, AFI transitioned to an independent international organization and was recognized by the United Nations and as a G20 Global Partnership for Financial Inclusion implementing partner."
+  },
+  "zahara_2015": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Zahara is a UK-based software company, founded in 2015, that develops cloud-based purchase-to-pay (P2P) and accounts payable (AP) automation solutions for businesses.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Finance",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015 by Martin Peirce, Zahara initially started as a product under Click2Scan Ltd before becoming a standalone company offering its Purchase-to-Pay solution."
+  },
+  "ey lausanne, switzerland_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "EY is a global professional services organization providing assurance, tax, consulting, and advisory services to clients across various industries in over 150 countries.",
+    "relevant_fields": [
+      "Consulting",
+      "Finance",
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "EY is one of the 'Big Four' professional services firms. It was formed in 1989 through the merger of Ernst & Whinney and Arthur Young & Co., with roots tracing back to the 19th century. EY has a significant focus on technology, investing in areas like AI (e.g., EY.ai platform) and offering a Tech MBA program to its employees."
+  },
+  "changzhou university_2015": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Changzhou University, as of 2015, was a public multidisciplinary institution of higher learning in Changzhou, China, with a strong emphasis on engineering, science, and arts.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "NGO",
+      "Consulting",
+      "Agriculture",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1978, the university was empowered to grant master's degrees in 2003 and had received national and provincial scientific and technological awards, including a second prize of the National Scientific and Technological Progress Award and a second prize of State Technological Invention by 2015. It was also jointly funded by the Jiangsu Provincial People's Government and major Chinese petroleum corporations (CNPC, Sinopec, CNOOC)."
+  },
+  "ottawa hospital research institute_current": {
+    "industry": "ngo",
+    "tier": "established",
+    "description": "The Ottawa Hospital Research Institute (OHRI) is a non-profit academic health research institute, serving as the research arm of The Ottawa Hospital and affiliated with the University of Ottawa, focusing on translating discoveries into better health outcomes.",
+    "relevant_fields": [
+      "NGO",
+      "SWE",
+      "Other"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2001 following the merger of three Ottawa hospitals. It houses approximately 2,200 to 2,300 scientists, clinician investigators, students, research fellows, and support staff. The institute developed an early-stage COVID-19 vaccine candidate (TOH-Vac1) and was involved in developing the first made-in-Canada CAR-T therapy. The OHRI is consistently ranked among Canada's top research hospitals and is a significant part of the Ottawa Academic Health Network, the second-largest life science research ecosystem in Ontario. It also has more than a dozen spinoff companies."
+  },
+  "move this world_2015": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Move This World is an EdTech company that provides a social-emotional learning program delivered through digital video tools to help PreK-12 students develop skills for understanding and regulating emotions.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded by Sara Potler LaHayne, the company transitioned from a direct service non-profit (Dance 4 Peace) to an online video-based for-profit program in 2014, making its digital tools accessible to schools in 2015."
+  },
+  "dalhousie university_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Dalhousie University is a public research university in Nova Scotia, Canada, offering a wide range of undergraduate and graduate programs and recognized for its research intensity and impact.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "NGO",
+      "Consulting",
+      "Agriculture",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1818, Dalhousie is one of Canada's oldest universities and a member of the U15 Group of Canadian Research Universities. It is recognized for its significant contributions in marine biology, oceanography, and health research, and attracts over $270 million in annual research funding. The university has an endowment of $681.5 million and boasts notable alumni, including a Nobel Prize winner and three prime ministers."
+  },
+  "property passbook_2015": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Property Passbook was an investor-first platform that leveraged data and smart analytics to help individuals identify, invest in, and manage global residential real estate opportunities.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Part of Chinaccelerator 09, an accelerator program."
+  },
+  "lavanda_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Lavanda is an award-winning proptech company that provides a SaaS-driven property management platform for flexible, short-term, and medium-term rentals across residential, student, and vacation properties.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2014/2015, Lavanda has raised over $15 million in funding, including a Series B round in February 2022. The company pivoted from a laundry-related business to its current property management platform. It has partnered with global real estate companies like JLL and Aldar."
+  },
+  "smithstreet solutions consulting_2015": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "SmithStreet Solutions Consulting was a Shanghai-headquartered strategy and market intelligence firm specializing in China market entry and growth strategies for global brands and Fortune 500 companies.",
+    "relevant_fields": [
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in May 2007 in Shanghai, China; recognized as a top 20 global Knowledge Process Outsourcing (KPO) vendor in 2009; a SmithStreet report was featured in Women's Wear Daily in October 2014; one of their projects was a Finalist case in The Economist Healthcare in Asia Conference in 2013."
+  },
+  "carrot fertility_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Carrot Fertility is a global fertility and family care platform that provides comprehensive, inclusive, and customizable fertility benefits and support to employees through their employers.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2016, Carrot Fertility has raised $115M-$116M in total funding, including a $75M Series C round in 2021. The company serves over 1,000 multinational employers and covers more than 4 million lives across over 170 countries. It has received recognition as one of Fast Company's Most Innovative Companies, CNBC's 100 Barrier Breaking Startups, and an Anthem Award for Best Diversity, Equity, & Inclusion Product. In 2024/2025, Carrot expanded its services to include menopause and low testosterone support and launched a faith-inclusive fertility care program. Carrot Fertility has also demonstrated superior clinical outcomes, with its IVF pregnancy and live birth rates exceeding national averages."
+  },
+  "asia community venture_2015": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "advanced analytics and research lab_current": {
+    "industry": "consulting",
+    "tier": "startup",
+    "description": "Advanced Analytics and Research Lab (AAARL) is a Canadian-based analytics consulting, services, and education company focused on helping organizations leverage data and technology for business goals and democratizing analytics.",
+    "relevant_fields": [
+      "SWE",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "AAARL was founded with the motivation to support firms in becoming more innovative in the digital disruption space and focuses on socially conscious projects in sectors like clean technology, clean energy, non-profit, and government."
+  },
+  "jfdi (joyful frog digital incubator)_2015": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Joyful Frog Digital Incubator (JFDI) was Southeast Asia's first startup accelerator, providing funding, mentorship, and a 100-day program to early-stage digital startups in Singapore.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2010, JFDI was Southeast Asia's first startup accelerator and by 2015 had invested in 70 digital startups. In 2015, it increased its investment per team to S$50,000 for a fixed 8.88% equity stake. The company's last accelerator cohort graduated in December 2015, and it ceased running independent startup accelerator programs in Singapore in 2016."
+  },
+  "goodkind_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Goodkind was a technology company that developed a student and family communications platform utilizing video messaging, texting, and AI chatbots for K-12 and higher education institutions.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Acquired by Niche on January 1, 2025, or January 7, 2025; founded in 2019 or 2020 in Toronto, Canada; received seed funding from Y Combinator."
+  },
+  "seekmi_2016": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Seekmi was an Indonesian digital platform in 2016 that connected users with on-demand home service professionals for various needs.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2015, Seekmi secured a seven-digit Series A funding round in May 2016 led by CyberAgent Ventures and was part of the first batch of Indonesian startups in Google Launchpad Accelerator."
+  },
+  "xberts_2016": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Xberts was an online community platform that provided a crowdtesting service for hardware innovators to collect reviews and feedback on their latest technical innovations.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015 and headquartered in San Francisco, CA, Xberts raised a Seed funding round of $120K in August 2016, bringing its total funding to $910K across three rounds."
+  },
+  "flickfit_2016": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Flickfit is a Japanese technology company founded in 2015 that develops and sells smart insoles and foot scanning devices for virtual shoe fitting, health management, and posture correction by collecting and analyzing foot movement and plantar pressure data.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015 by Hirohito Hirohashi; focused on developing wearable tech for foot data analysis."
+  },
+  "brinc_2016": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Brinc is a global venture accelerator and investor that supports startups in areas such as hardware, IoT, food technology, clean energy, and health tech, with a mission to build a more sustainable and equitable future.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2014, Brinc celebrated its second anniversary in 2016 and expanded its programs to Hong Kong, China, and Barcelona."
+  },
+  "youyou mobile_2015": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "YouYou Mobile was a China-based company that provided mobile Wi-Fi rental services to Chinese outbound travelers, covering 120 countries and territories.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2012; by 2015, it was the leading mobile Wi-Fi rental service provider in China with approximately half a million customers."
+  },
+  "cyberport hk_2016": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Cyberport HK is a digital technology hub wholly owned by the Hong Kong SAR Government, dedicated to fostering the growth of the local information and communication technology (ICT) industry by providing state-of-the-art facilities, incubation programs, and funding for startups.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Wholly owned by the Hong Kong SAR Government; launched the Cyberport Macro Fund (CMF) in 2016 to support local startups; established as an accelerator and incubator program in 2004."
+  },
+  "robert bosch_2016": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Robert Bosch GmbH is a German multinational engineering and technology company that, as of 2016, was a leading global supplier of technology and services across mobility solutions, industrial technology, consumer goods, and energy and building technology.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in Stuttgart in 1886 by Robert Bosch; 92% of its share capital is held by the charitable Robert Bosch Stiftung GmbH; in 2016, it acquired ITK Engineering and was ranked as the world's most admired motor vehicle parts supplier by Fortune."
+  },
+  "cisco_2015": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Cisco Systems, Inc. is an American multinational digital communications technology conglomerate that develops, manufactures, and sells networking hardware, software, and telecommunications equipment.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Cisco was founded in December 1984 by Leonard Bosack and Sandy Lerner, pioneering multiprotocol router systems to connect distant computers. In 2015, John Chambers stepped down as CEO, succeeded by Chuck Robbins, and the company divested its television set-top-box business to Technicolor for $600 million. Notable acquisitions in 2015 included OpenDNS for security and Embrane for software-defined networking, and Cisco was recognized as an innovation leader in several networking categories."
+  },
+  "https://www.greenlite.ai/_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Greenlite AI is an AI agent platform that automates financial crime compliance tasks like KYC, AML, and sanctions for regulated banks and fintechs.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2023 by Will Lawrence and Alex Jin; secured $15 million in Series A funding in May 2025, bringing total funding to $20 million; backed by Greylock, Thomson Reuters Ventures, Canvas Prime, and Y Combinator; developed proprietary 'Trust Infrastructure' for regulatory compliance."
+  },
+  "husky energy_2016": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Husky Energy was a Canadian integrated energy company engaged in the exploration, development, production, refining, and marketing of crude oil, natural gas, and related products.",
+    "relevant_fields": [
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1938 in Cody, Wyoming. In July 2016, Husky Energy experienced a significant pipeline spill of 225,000 liters of heavy crude oil into the North Saskatchewan River, leading to environmental charges and a $3.8 million penalty. The company was later acquired by Cenovus Energy in January 2021."
+  },
+  "symbi medical_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Symbi Medical was a Canadian company that developed remote patient education software solutions for endoscopic clinicals and other medical procedures, which was later acquired.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2018, Symbi Medical was acquired by Blue Charm Adherence in March 2021 after raising $25K in seed funding."
+  },
+  "accenture toronto_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Accenture is a global professional services company that provides a broad range of services in strategy and consulting, technology, operations, and digital transformation.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Accenture Toronto serves as a major hub, particularly for Financial Services and Mining clients. Accenture has a Canada innovation hub in Toronto, which was expected to add 800 high-skill technology jobs by the end of 2020. Globally, Accenture has been very acquisitive, completing over 350 acquisitions since splitting from Arthur Andersen. In September 2025, Accenture acquired IAMConcepts, a Canadian company specializing in identity and access management (IAM) services, to expand its cybersecurity footprint in Canada."
+  },
+  "google new york_current": {
+    "industry": "tech",
+    "tier": "faang",
+    "description": "Google New York is the company's second-largest global office, serving as a focal point for innovation across two campuses in Chelsea and Hudson Square, including the newly opened St. John's Terminal.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance",
+      "UX",
+      "Program Management",
+      "Sales",
+      "Business Development",
+      "Marketing"
+    ],
+    "confidence": 1.0,
+    "notable": "Google's New York office is its second-largest globally, housing over 14,000 employees as of February 2024. The newest office, St. John's Terminal, opened in February 2024, built atop a renovated 1930s rail terminal and designed with a team-first, flexible workspace model. The Google Creative Lab design team, based in New York City, contributed to a cohesive design vision for Google's products."
+  },
+  "isae supaero_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "ISAE-SUPAERO is a French Grande \u00c9cole and a world leader in higher education and research in aerospace engineering, training engineers for the global aerospace industry.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1909 as the world's first dedicated institute of aerospace engineering, it is a public institution under the French Ministry of the Armed Forces and is highly ranked among Europe's engineering schools. It resulted from the merger of SUPAERO and ENSICA in 2007 and recently (June 2025) created the TSAAE (Toulouse School of Aviation and Aerospace Engineering) brand with ENAC to strengthen its international presence."
+  },
+  "xpertsea_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "XpertSea is a Canadian technology company that uses AI and a data-driven marketplace to help aquaculture farmers optimize production, manage operations, and access financial services for sustainable seafood farming and trading.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Agriculture",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2012, XpertSea raised a $20 million USD Series B funding round in August 2021, bringing its total funding to approximately $37.5 million CAD. The company's executive team and board achieved a majority of women following the Series B investment. They utilize artificial intelligence, computer vision, and machine learning in their platform."
+  },
+  "mosaic_current": {
+    "industry": "agriculture",
+    "tier": "established",
+    "description": "The Mosaic Company is a Fortune 500 global leader in producing and marketing concentrated phosphate and potash crop nutrients for the agricultural industry.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Agriculture",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Formed in 2004 from a merger of IMC Global and Cargill's crop nutrition division, Mosaic is the largest U.S. producer of potash and phosphate fertilizer. Notable acquisitions include Vale Fertilizantes for $2.5 billion (completed in 2018) and CF Industries' phosphate business for $1.4 billion in 2014. In December 2024, Mosaic sold its 25% stake in Ma'aden Wa'ad Al Shamal Phosphate Company to Ma'aden, receiving shares valued at approximately $1.5 billion."
+  },
+  "phinary advisory_2016": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "juniper_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Juniper Networks was an American multinational corporation that developed and marketed networking products including routers, switches, network management software, network security products, and software-defined networking technology, now operating as part of Hewlett Packard Enterprise.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1996 by Pradeep Sindhu. Acquired by Hewlett Packard Enterprise (HPE) for approximately $14 billion, with the deal closing on July 2, 2025. Juniper was recognized as a Gartner Leader for its AI-Native networking platform, Mist AI. The company has received various awards, including being recognized as a World's Most Ethical Company and appearing on Fortune's World's Most Admired Companies list."
+  },
+  "prenetics_2016": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Prenetics was a health sciences company in 2016, specializing in genomic and diagnostic testing with a focus on disease prevention, including the launch of a rapid DNA-based colon cancer screening product.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2014; launched a rapid DNA-based colon cancer screening product in 2016; received early strategic funding from investors including Alibaba Group."
+  },
+  "cogent labs_2017": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Cogent Labs is a Japan-based AI platform that develops artificial intelligence tools to convert handwritten and paper documents into digital data and discover insights from text-based information.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2014; raised nearly US$12 million in a Series A funding round in 2017, led by SBI Investment and Toppan Forms."
+  },
+  "nise tech_2016": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Nise Tech manufactured the Nise Wave, a WiFi-enabled sous-vide precision cooking device controlled by a mobile application.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2014, Nise Tech raised $1.53 million in early-stage venture capital funding in January 2016 and was granted an international patent for its cooking system in the same month."
+  },
+  "spacemen studio_2016": {
+    "industry": "consulting",
+    "tier": "startup",
+    "description": "Spacemen Studio was an award-winning multidisciplinary design practice established in 2014, based in Shanghai and Kuala Lumpur, specializing in interior design, architecture, and brand architecture.",
+    "relevant_fields": [
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2014 by Edward Tan, the studio moved into a new 600 square meter headquarters in Shanghai in 2016, designed to also serve as an incubator for design start-ups and accommodate a rapidly growing team."
+  },
+  "citigroup toronto_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Citigroup is a global financial services company that provides a wide range of financial products and services to consumers, corporations, governments, and institutions worldwide.",
+    "relevant_fields": [
+      "Finance",
+      "SWE",
+      "Banking",
+      "Investment Banking",
+      "Capital Markets",
+      "Advisory",
+      "Product",
+      "Risk",
+      "Operations",
+      "Technology",
+      "Wealth Management"
+    ],
+    "confidence": 1.0,
+    "notable": "Citigroup was formed in 1998 by the merger of Citicorp and Travelers Group, with roots tracing back to the City Bank of New York founded in 1812. It is considered a systemically important bank and one of the eight global investment banks in the Bulge Bracket. Citi Canada has been operating for over 100 years and has a large and growing technology presence in the Toronto area, employing close to 3,000 developers."
+  },
+  "flickfit_2017": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Flickfit (also known as Flicfit) is a Japanese tech company founded in 2015 that develops and sells smart insoles to collect and analyze foot movement and health data.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015 by Hirohito Hirohashi."
+  },
+  "dahmakan_2017": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Dahmakan was a Malaysian food delivery startup that utilized a vertically integrated, tech-driven model for meal preparation and last-mile delivery in 2017.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015 by former Foodpanda executives, it was the first Malaysian startup accepted into Y Combinator and secured over $3.3 million in seed and follow-up funding by 2017."
+  },
+  "ryno & makeship_2017": {
+    "industry": "other",
+    "tier": "startup",
+    "description": "Ryno Global was a supply chain and logistics service based in Shenzhen, China, specializing in customizing products and drop-shipping them worldwide in 2017.",
+    "relevant_fields": [
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Ryno Global was co-founded in 2017 and achieved 8-figure annual revenue in the same year. Makeship, co-founded by the same individual, Rakan Al-Shawaf, was established in 2018 and therefore did not exist in 2017."
+  },
+  "proof experiences_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Proof Experiences is an agency specializing in experiential marketing, events, and experiential education to create impactful face-to-face experiences that drive business results for brands.",
+    "relevant_fields": [
+      "Marketing",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "The company has been operating for over 25 years, was formerly known as Free for All Marketing, and has been certified as a Great Place to Work in 2018, 2019, and 2022."
+  },
+  "elevate_current": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "leaders fund_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Leaders Fund is a venture capital firm based in Toronto, Canada, that invests in early-stage cloud business software, internet security, artificial intelligence, and software-as-a-service (SaaS) companies.",
+    "relevant_fields": [
+      "Finance",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2016, Leaders Fund operates an evergreen fund and has invested in 31 companies, with its portfolio including 3 unicorns and 6 acquisitions, such as Drata ($2B valuation), Snyk ($3.3B valuation), and Ada ($1.2B valuation)."
+  },
+  "microsoft_current": {
+    "industry": "tech",
+    "tier": "faang",
+    "description": "Microsoft is a multinational technology corporation that develops, manufactures, licenses, supports, and sells computer software, consumer electronics, personal computers, and related services, with a strong focus on cloud computing and artificial intelligence.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded by Bill Gates and Paul Allen on April 4, 1975. Notable acquisitions include Activision Blizzard (completed October 2023 for $75.4 billion), LinkedIn (2016 for $26.2 billion), and GitHub (2018 for $7.5 billion). The company received the IDA Ireland Special Recognition Award in 2025 for its 40-year contribution to the Irish economy. It is considered one of the most valuable public companies globally with a market capitalization of approximately $3.15 trillion (as of February 2, 2026)."
+  },
+  "coherent capital advisors_2016": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Coherent Capital Advisors, as interpreted from available information, is a firm focused on data-driven fundraising, identifying strategic investors, and accelerating venture growth for disruptive technology startups.",
+    "relevant_fields": [
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 0.7,
+    "notable": null
+  },
+  "rheinmetall defence_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Rheinmetall Defence is a leading international systems supplier in the defense industry, developing and manufacturing advanced military systems and equipment, including armored vehicles, weapon systems, air defense, and simulation and training solutions.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1889, Rheinmetall AG is a publicly traded company listed on Germany's DAX index since March 2023, is the largest German and fifth-largest European arms manufacturer, and has made several notable acquisitions, including Leichtwerk AG, EMT (UAV manufacturer), and Loc Performance."
+  },
+  "emos_2017": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "epropel_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "ePropelled is a technology company specializing in high-efficiency electric propulsion systems, intelligent motors, generators, and power management solutions for uncrewed vehicles, light electric vehicles, industrial motors, and pumps.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2018 by Nick Grewal, ePropelled acquired ElectronicaUK Ltd in 2018, raised $15 million in Series A funding in 2021, and achieved positive cash flow in 2023. The company holds 40 patents across 13 patent families and is expanding its global manufacturing operations."
+  },
+  "groupstar_2017": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "GroupStar was a Singapore-based company founded in 2015, providing digital marketing services.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015 by Rachelle Lao, it received $54.1K in accelerator/incubator funding in March 2016."
+  },
+  "topoffer_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "TopOffer is a real estate company based in the Bay Area of California that specializes in purchasing homes for cash, offering sellers a fast and commission-free sale without the need for repairs or staging.",
+    "relevant_fields": [
+      "Finance",
+      "Operations",
+      "Sales"
+    ],
+    "confidence": 0.9,
+    "notable": "The company boasts over 20 years of real estate experience in the Bay Area, has completed hundreds of projects, and commits a portion of its profits to community initiatives."
+  },
+  "wai chi - fujitsu_2017": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Wai Chi Holdings Company Limited is a Hong Kong-based investment holding company primarily engaged in the manufacture and sale of semiconductor products, including LED backlight and LED lighting products, and semiconductor memory chips.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 0.6,
+    "notable": "Wai Chi Holdings Company Limited was founded in 1984 and listed on the Main Board of The Stock Exchange of Hong Kong Limited in November 2014. In 2017, it was recognized as the world's largest manufacturer of automotive backlights by product shipments. No evidence of a combined entity named 'Wai Chi - Fujitsu' operating in 2017 was found; Fujitsu Limited is a separate Japanese multinational information and communications technology company."
+  },
+  "nise tech_current": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "kpmg toronto_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "KPMG Toronto is a prominent professional services firm in Canada, offering audit, tax, and advisory services to a wide range of industries as part of the global KPMG network.",
+    "relevant_fields": [
+      "Consulting",
+      "Finance",
+      "SWE"
+    ],
+    "confidence": 1.0,
+    "notable": "KPMG is one of the 'Big Four' accounting firms globally. KPMG Law, affiliated with KPMG in Canada, has been recognized as one of Canada's Best Law Firms for Tax Law for three consecutive years. KPMG in Canada is consistently ranked as a top employer in Canada and the Greater Toronto Area."
+  },
+  "pycno_2017": {
+    "industry": "agriculture",
+    "tier": "startup",
+    "description": "Pycno developed and provided professional, easy-to-use wireless soil and weather sensors and a cloud-based data analytics platform for agriculture, enabling data-driven decisions to optimize resource use and increase yields.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Agriculture",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in the UK in 2014; participated in Start-Up Chile in 2014; developed proprietary mesh network sensor technology reported to be five times cheaper than competitors."
+  },
+  "dow_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Dow Inc. is a global materials science company that develops and manufactures a wide range of advanced materials, functional ingredients, and specialty chemicals for diverse industries.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Agriculture",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1897 as The Dow Chemical Company, it is a publicly traded company and was among the three largest chemical producers globally in 2021. Dow Inc. has been recognized as one of Fortune's 100 Best Companies to Work For\u00ae for five consecutive years, including 2025. In early 2026, Dow announced plans to cut approximately 4,500 jobs globally, increasing its reliance on artificial intelligence and automation to simplify operations and enhance efficiency."
+  },
+  "heartisans_2017": {
+    "industry": "ngo",
+    "tier": "established",
+    "description": "Heartisans is a 501(c)(3) nonprofit organization based in Longview, Texas, that provides job-readiness training and life skills to underserved women.",
+    "relevant_fields": [
+      "NGO"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2013, it opened its retail store in November 2014 and partnered with Longview Economic Development Corporation (LEDCO) as an ACT WorkKeys Career Ready site."
+  },
+  "aviron_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Aviron is a connected fitness company that manufactures gamified rowing machines and a fit bike, offering interactive workout experiences with games, guided programs, and virtual rows.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2018/2019; Y Combinator company; raised $23.5M in total funding, including a $18.5M Series A round in December 2021; backed by investors like Stripes, Samsung NEXT, and the co-founder of Oculus; recognized as #161 on Forbes' 'Canada's Best Startup Employers (2024)'."
+  },
+  "ryno & makeship_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Makeship is an online platform that partners with content creators to crowdfund and produce limited-edition custom plush toys and other collectibles, having originated as a spinoff from the shipping logistics company Ryno Global.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Design",
+      "Operations"
+    ],
+    "confidence": 0.95,
+    "notable": "Makeship was founded in 2018 by Kevin Wang and Rakan Al-Shawaf in Vancouver, Canada, as a spinoff from their earlier shipping logistics company, Ryno Global. It operates on a crowdfunding model where products go into production if a sales goal is met. Makeship actively partners with numerous content creators and brands for merchandise collaborations."
+  },
+  "https://www.alpacaml.com/_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "AlpacaML was an AI rendering engine and creative tooling platform that transformed sketches and images into high-quality, styled visuals, designed to empower artists and accelerate their workflows.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2022, AlpacaML raised $4.2 million in seed funding before being acquired by the AI video editing startup Captions in November 2024. Following the acquisition, AlpacaML's CEO, William Buchwalter, joined Captions as a research engineer, and all six of AlpacaML's employees were offered positions within Captions' product engineering teams. Its platform was known for its integration with Photoshop."
+  },
+  "ascent robotics_2018": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Ascent Robotics was a Tokyo-based AI startup in 2018, developing intelligent software solutions for industrial robotics and autonomous mobility.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2016, Ascent Robotics raised $10.3 million in a Series A funding round in March 2018, led by SBI Investment."
+  },
+  "esri jakarta_2018": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Esri Indonesia is the sole distributor of Esri Geographic Information System (GIS) technology in Indonesia, providing world-leading ArcGIS platform solutions and services to various sectors.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 0.95,
+    "notable": "Established in 2004; part of the Boustead Geospatial Group, the largest group of ArcGIS specialists outside the US; employs over 100 industry professionals and serves over 1,000 organizations."
+  },
+  "http://fuego.io_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Fuego.io is a mobile commerce platform that enables Shopify merchants to create customizable, AI-powered native mobile apps for their online stores without coding.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2021, Fuego.io is venture capital-backed with Soma Capital as an investor."
+  },
+  "dapper labs inc_current": {
+    "industry": "tech",
+    "tier": "unicorn",
+    "description": "Dapper Labs is a technology company that develops blockchain-based experiences and digital collectibles, best known for creating NFT projects like CryptoKitties and NBA Top Shot, and the Flow blockchain.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2018, Dapper Labs was spun out of Axiom Zen. The company developed popular NFT projects such as CryptoKitties, NBA Top Shot, NFL All Day, and UFC Strike. They are also the creators of the Flow blockchain, designed for scalability and ease of use in consumer-scale applications. Dapper Labs achieved a valuation of $7.6 billion in September 2021 and has raised over $600 million in funding. Notable acquisitions include Brud in October 2021 and OK Play in June 2022. The company has been recognized as Canada's top unicorn and one of Fast Company's '50 world's most innovative companies' and the no.1 gaming company."
+  },
+  "microsoft research india_2018": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Microsoft Research India is a computer science research lab, a division of Microsoft, that in 2018 focused on advancing state-of-the-art technology in areas like AI, machine learning, algorithms, and socio-technical systems with a global societal impact.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2005; notable projects around 2018 included 99DOTS for tuberculosis adherence, Blockene for lightweight blockchain, and applications of machine learning in agriculture and healthcare; hosted the Academic Research Summit focused on AI in January 2018."
+  },
+  "university of toronto_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "The University of Toronto is a globally recognized public research university in Canada, founded in 1827, known for its extensive research, teaching, and innovation.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "NGO",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1827 as King's College, the university is recognized as the birthplace of significant discoveries like insulin, stem cell research, and the first artificial cardiac pacemaker. It consistently ranks as the #1 university in Canada and among the top 20-30 globally. The University of Toronto is also the top university in Canada for research-based startups and has received the largest philanthropic gift and research grant in Canadian history. In 2024, its publishing arm, University of Toronto Press, acquired Canadian legal publisher Irwin Law and a linguistics list from Equinox publishers."
+  },
+  "grab_2018": {
+    "industry": "tech",
+    "tier": "unicorn",
+    "description": "Grab was a leading Southeast Asian technology company in 2018, operating a super-app primarily focused on ride-hailing, food delivery, and digital payment services.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "In March 2018, Grab acquired Uber's Southeast Asia operations, including Uber Eats, with Uber receiving a 27.5% stake in Grab. In 2018, Grab also launched Grab Financial, its financial arm, and expanded its GrabFood and GrabExpress courier services. The company was founded in 2012 as MyTeksi by Anthony Tan and Tan Hooi Ling in Kuala Lumpur, Malaysia. In 2018, Grab was valued at an estimated $6 billion."
+  },
+  "moneylion_2018": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "MoneyLion is a mobile finance platform that empowers consumers to manage their financial lives through products for borrowing, saving, and investing, leveraging analytics and machine learning for personalized advice.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2013, MoneyLion secured $42 million in Series B funding in January 2018, bringing its total equity financing to $67 million, and had surpassed 1.5 million users by early 2018."
+  },
+  "prenetics_2018": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "cleen detailing_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Cleen Detailing is Canada's largest and highest-rated mobile car detailing company, providing convenient and high-quality vehicle cleaning services directly to customers.",
+    "relevant_fields": [
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2016 by two university students, Cleen Detailing is recognized for its innovative self-contained mobile detailing vehicles and for championing a 'Living Wage' by paying its employees 40% above the industry average."
+  },
+  "espci paris_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "ESPCI Paris is a prestigious French \"grande \u00e9cole\" and a world-class research center in physics, chemistry, and biology, known for its interdisciplinary approach and strong links to innovation and industry.",
+    "relevant_fields": [
+      "SWE",
+      "Consulting",
+      "Finance",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1882 by the City of Paris, ESPCI Paris has educated and hosted six Nobel Prize laureates, including Marie and Pierre Curie. It is consistently ranked among the top engineering schools in France and is recognized for significant innovations like radium, polonium, the neon tube, and sonar. The institution also has a startup incubator, PC'up, which has supported 30 startups since 2015."
+  },
+  "guap_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "GUAP is a multi-platform digital media company and creative agency focused on celebrating and showcasing youth culture, art, music, and fashion.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015, GUAP launched as the world's first print magazine using augmented reality and has since grown to include an online magazine, events, creative studios, and an award-nominated in-house creative agency. They have collaborated with major brands such as Nike, TikTok, Coca-Cola, and Adidas, and have received multiple awards for their innovative approach to media."
+  },
+  "manzanita k.k_2018": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Manzanita K.K. is a Tokyo-based company that specializes in intelligent marketing, utilizing neuroscience and data science to power its Gen3 marketing platform, ax3, for optimizing consumer decision-making.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Creator of ax3, the world's first neuroscience-based platform that powers Gen3 marketing."
+  },
+  "https://www.readtrellis.com/_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Trellis is an AI-powered educational technology company that provides an AI tutor and textbook companion for reading, learning, and listening.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2023, Trellis has raised $35.5M across 5 funding rounds, and offers an AI learning companion named 'Celeste'."
+  },
+  "zx ventures_2018": {
+    "industry": "other",
+    "tier": "established",
+    "description": "ZX Ventures is AB InBev's global growth and innovation group, established in 2015 to develop new products and businesses, and invest in disruptive ventures primarily within and around the beverage industry.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2015 by AB InBev, the world's largest brewer, as its disruptive growth and innovation arm. In 2018, it made 5 acquisitions, including The Hand & Malt Brewing Company and Atom Group (which included Master of Malt). Its portfolio also saw Rappi become a unicorn in 2018."
+  },
+  "ivado labs_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "IVADO Labs is a Montreal-based company that designs and delivers customized artificial intelligence and optimization solutions to businesses across various industries.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Data Scientist"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2017 by H\u00e9l\u00e8ne Desmarais and Andrea Lodi. Listed #92 on Forbes' 'Canada's Best Startup Employers (2024)'. It is a core execution partner of SCALE AI, Canada's AI supercluster, and manages the INVEST-AI program to accelerate AI adoption in Quebec companies."
+  },
+  "ryno & makeship_2018": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Makeship, founded in 2018, is a crowdfunding platform that allows social media influencers and content creators to produce and sell limited-edition merchandise to their fans.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Makeship was founded in August 2018 by Rakan Al-Shawaf and Kevin Wong (also known as Kevin Tao), building upon principles from Ryno Global, a logistics company co-founded by Al-Shawaf in 2017."
+  },
+  "financial times_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "The Financial Times is a British daily newspaper and digital publication providing global business, finance, and economic news and analysis.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Finance",
+      "Growth",
+      "Other (Journalism, Marketing, Strategy, Data)"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1888, the Financial Times is known for its distinctive salmon-pink paper, a tradition since 1893. It was acquired by the Japanese media company Nikkei Inc. in 2015 for \u00a3844 million from Pearson, which had owned a controlling stake since 1957. The company has a significant global presence, with offices in multiple cities and approximately 1.3 million subscribers as of 2023, largely digital."
+  },
+  "surfline_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Surfline is a surf forecasting and media company that provides real-time ocean and wave conditions, surf reports, forecasts, and editorial content to surfers and ocean enthusiasts worldwide.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1985 by Sean Collins as a pay-per-call surf report service. The company raised $30 million in Series B funding in December 2020. Surfline has acquired Magicseaweed (2017), Buoyweather.com (2007), and Fishtrack.com (2012). It was named one of Fast Company's 50 Most Innovative Companies of 2022 worldwide and the #2 Most Innovative Company in Sports for its advancements in wave forecasting, camera technology, and storytelling. Surfline utilizes AI and machine learning in its wave forecasting and advised the 2021 Olympic Committee on anticipated wave conditions for the first Olympic surfing competition."
+  },
+  "unaids_2019": {
+    "industry": "ngo",
+    "tier": "established",
+    "description": "UNAIDS is the Joint United Nations Programme on HIV/AIDS, leading and inspiring the world to achieve universal access to HIV prevention, treatment, care, and support.",
+    "relevant_fields": [
+      "NGO"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1996, UNAIDS is a unique joint venture of multiple UN system organizations and leads the global effort to end AIDS as a public health threat by 2030. In 2019, an independent Evaluation Office was established, and donor government funding for HIV in low- and middle-income countries was US$7.8 billion."
+  },
+  "lumencache_2019": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Lumencache develops low-voltage DC power distribution systems for smart buildings, optimizing energy use and simplifying wiring for LED lighting and other electronic devices.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2011 by Derek Cowburn; developed low-voltage DC power distribution for smart buildings. Accepted into SOSV's HAX hardware accelerator. Secured a seat on the Industry Advisory Board for a US/China Clean Energy Research Center program. Piloted in a Global Himalayan Expedition. Sold over $1.8 million of its LibRE Proof-of-Concept since 2012."
+  },
+  "petabencana.id_2019": {
+    "industry": "ngo",
+    "tier": "established",
+    "description": "PetaBencana.id is a free, web-based platform that utilizes crowd-sourced reporting and government validations to provide real-time disaster information for emergency response and management in Indonesia.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "NGO"
+    ],
+    "confidence": 1.0,
+    "notable": "PetaBencana.id won the United Nations Public Service Award (UNPSA) in 2019 for \"Ensuring Integrated Approaches in Public-sector Institutions\". It was initiated by the Indonesian National Disaster Management Agency (BNPB) and developed in collaboration with organizations like MIT, USAID, Pacific Disaster Center, and Humanitarian OpenStreetMap Team."
+  },
+  "robert bosch gmbh_2019": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Robert Bosch GmbH is a German multinational engineering and technology company that provides technology and services across mobility, industrial technology, consumer goods, and energy and building technology sectors.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in Stuttgart in 1886 by Robert Bosch; in 2019, 92% of its share capital was held by the charitable Robert Bosch Stiftung GmbH; in 2019, the company sold its packaging machinery business unit and acquired full control of EM-motive GmbH, an electric motor joint venture."
+  },
+  "rbc capital markets_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "RBC Capital Markets is a global investment bank that provides a comprehensive suite of banking, finance, and capital markets services to corporations, institutional investors, asset managers, and governments worldwide.",
+    "relevant_fields": [
+      "Finance",
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "RBC Capital Markets is part of Royal Bank of Canada (RBC), founded in 1864. Notable acquisitions by its parent company include Brewin Dolphin (2022) and HSBC Canada (2024). The firm is consistently recognized as a top investment bank, including being named Best Investment Bank in Canada and Best Research Bank in North America by Euromoney in 2025. It is also a leading global M&A advisor."
+  },
+  "zenko superfoods_2019": {
+    "industry": "agriculture",
+    "tier": "startup",
+    "description": "ZENKO Superfoods is a Singapore-based healthy snack company, founded in 2019, that transforms ancient superfoods into nutritious, plant-based snacks through a 'seed-to-snack' model by working directly with local farmers.",
+    "relevant_fields": [
+      "Agriculture",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded on February 12, 2019; operates with a 'seed-to-snack' model by collaborating directly with local farmers; identified as an unfunded startup in 2019."
+  },
+  "uplabasia + hellojuniper_2019": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Hellojuniper, likely operating as Juniper Creates in 2019, was an e-commerce platform that partnered with online creators and influencers to design, manufacture, and sell custom merchandise.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.8,
+    "notable": "Juniper Creates was founded in 2016 and generated $9 million in revenue in 2019."
+  },
+  "campr inc._current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Campr Inc. is an app-based peer-to-peer platform based in Oslo, Norway, that enables users to rent out and find campervans and other camping vehicles.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in Oslo, Norway in 2020 and is currently unfunded, but developed and supported by Ferda, a leading Norwegian dealership."
+  },
+  "giftpack inc._2019": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Giftpack Inc. was an AI-powered cross-border gifting platform that aimed to revolutionize corporate and personalized gifting services using big data and artificial intelligence.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in June 2016 by Archer Chiang, Irene Ling, and Bing-Yue Chen, with its product officially launching in June 2017. It secured its first recorded funding, an accelerator/incubator round of $70K, in October 2018."
+  },
+  "moneylion_2019": {
+    "industry": "finance",
+    "tier": "unicorn",
+    "description": "MoneyLion is a digital financial platform that provides mobile banking, lending, and investment solutions to empower consumers to manage their finances.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2013, MoneyLion achieved a valuation of nearly $1 billion after a $160 million Series C funding round in July 2019, and received the Finovate Award for Best Digital Bank, Benzinga FinTech Award for Innovation in Personal Finance, and the Webby Awards 2019 People's Voice Award in 2019."
+  },
+  "greenology_2019": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Greenology Products, LLC is a consumer product manufacturer specializing in USDA certified organic, natural, and eco-friendly cleaning, laundry, and health & beauty products.",
+    "relevant_fields": [
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2008, it was the first company to receive USDA Organic Certification in the household cleaning industry, and its Greenshield Organic\u00ae brand was rated among the safest consumer products by the Environmental Working Group."
+  },
+  "entropica labs_2019": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Entropica Labs was a Singapore-based startup developing quantum algorithms and software, initially focusing on applications in life sciences like network biology and genomics to advance precision medicine, and bridging quantum research with real-world applications.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2018, it was spun out of Singapore's Centre for Quantum Technologies at the National University of Singapore."
+  },
+  "boozeat_2019": {
+    "industry": "other",
+    "tier": "startup",
+    "description": "Boozeat is an online platform that facilitates the purchase and delivery of authentic alcoholic beverages and pairing dishes directly from brand owners and sole importers.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2013 by Jessie Chong and Elyse Leong, the company aimed to simplify the process of acquiring authentic alcoholic beverages by connecting consumers directly with brand owners and sole importers."
+  },
+  "webapp.io_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Webapp.io was a DevOps platform that offered rapid full-stack preview environments, CI/CD, and end-to-end testing for web applications using memory snapshots.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Acquired by Harness; platform is scheduled to shut down on June 1, 2025. Founded in 2020 and was part of the Y Combinator Summer 2020 batch."
+  },
+  "cmg landscape architecture_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "CMG Landscape Architecture is a mission-oriented landscape architecture and urban design studio focused on increasing social and ecological well-being through artful design and improving public spaces.",
+    "relevant_fields": [
+      "Consulting"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded over 17 years ago by Kevin Conger, Willett Moss, and Chris Guillard, the firm has received significant recognition, including the 2024 American Architecture Award for Urban Planning/Landscape Architecture for the Civic Center Public Realm Plan, a 2023 AIA California Urban Design Award, and a 2024 Architect's Newspaper Best of Design Award for the YouTube Campus Expansion. They are known for large-scale urban design and resilience projects such as the Treasure Island redevelopment in San Francisco."
+  },
+  "fernway_2019": {
+    "industry": "other",
+    "tier": "startup",
+    "description": "Fernway is a company founded in 2018 that provides cannabis-based vaping products, including vaporizer cartridges made with cannabis oil and natural terpenes.",
+    "relevant_fields": [
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2018; executed a Host Community Agreement on March 19, 2019, for product manufacturing; secured its first funding round on April 7, 2019."
+  },
+  "mekong timber plantations_2019": {
+    "industry": "agriculture",
+    "tier": "established",
+    "description": "Mekong Timber Plantations is a sustainable plantation forestry company in Laos that grows and processes eucalyptus and acacia trees for timber products, operating on approximately 24,000 hectares of concession land and involving 5,000 smallholder farmers in an outgrower scheme.",
+    "relevant_fields": [
+      "Agriculture",
+      "NGO",
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1999, Mekong Timber Plantations achieved FSC certification in October 2019 and implemented a Child Labour Remediation and Youth Inclusion programme in 2019."
+  },
+  "sosv (orbit startups)_2019": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "SOSV is a global venture capital firm and accelerator that, in 2019, operated programs like Chinaccelerator and MOX to fund and scale early-stage tech startups, particularly in emerging markets.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "SOSV was ranked as the #2 most active Seed VC globally in 2019, and its accelerator programs Chinaccelerator (Asia's first startup accelerator, started 2010) and MOX (launched 2015) formed the foundation for what would later become Orbit Startups."
+  },
+  "tesla motors_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Tesla, Inc. is an American multinational automotive and clean energy company that designs, manufactures, and sells electric vehicles, battery energy storage, solar products, and is expanding into AI and robotics.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in July 2003 by Martin Eberhard and Marc Tarpenning, with Elon Musk becoming chairman in 2004 and later CEO. It became the world's most valuable automaker in July 2020 and has surpassed a $1 trillion market capitalization multiple times. Tesla is currently expanding into AI and robotics, with plans to mass-produce humanoid robots (Optimus) and expand robotaxi services by the end of 2026. The company has also recently solved its 4680 battery's dry cathode process, aiming for lower production costs."
+  },
+  "lfant medical_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "LFAnt Medical is a health tech startup developing a portable diagnostic device and software platform for accessible, at-home testing of various diseases, initially focusing on sexually transmitted infections.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2019 in Toronto, Canada, LFAnt Medical developed 'The Compact' for rapid diagnostic testing and has raised $7.55K in funding from investors including Startup Canada, Centech Accelerator, and McGill Dobson Centre for Entrepreneurship."
+  },
+  "circ_2019": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Circ was a German electric scooter sharing company that operated in numerous cities across Europe and the Middle East.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Raised approximately $60.6 million in Series A funding in January 2019; acquired by Bird, an American micromobility company, in January 2020."
+  },
+  "carbon pulse_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Carbon Pulse is a subscription-based online B2B service providing in-depth news, intelligence, and data on global carbon pricing, climate change policies, and environmental markets.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded around 2015-2016 by three ex-Reuters/Point Carbon journalists; co-produces the Carbon Forward conference series; expanded its offerings in July 2025 to include Carbon Pulse Premium, Net Zero Pulse, and Nature & Biodiversity Pulse; has raised an undisclosed amount in funding, including a grant from the European Union."
+  },
+  "\u2014_2020": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "cansbridge fellowship_current": {
+    "industry": "ngo",
+    "tier": "established",
+    "description": "The Cansbridge Fellowship is a Canadian non-profit organization that provides high-potential university students with a $10,000 grant for self-organized international internships in Asia, a Silicon Valley bootcamp, and a lifelong entrepreneurial network to cultivate global leaders and innovators.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance",
+      "NGO",
+      "Other"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2011 by William Yu, the fellowship is entirely non-profit and alumni-run, boasting an acceptance rate of under 2% for its annual cohort of Canadian university students."
+  },
+  "wombo.ai_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "WOMBO.ai is a Canadian AI entertainment company specializing in popular consumer-facing generative AI applications for creating content like lip-sync videos and AI art.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2020 by Ben-Zion Benkhin, WOMBO.ai has raised $9 million in Series A funding in September 2024 and previously secured a $6 million seed round in 2021, valuing it at $40 million USD. Its applications, including WOMBO and WOMBO Dream, have achieved over 200 million downloads and reached the #1 spot in over 100 countries. Google recognized WOMBO Dream as its App of the Year in 2022. Notable investors include NVIDIA, CoreWeave, and Ashton Kutcher's Sound Ventures."
+  },
+  "student energy_current": {
+    "industry": "ngo",
+    "tier": "established",
+    "description": "Student Energy is a global youth-led organization empowering young people to accelerate a just and sustainable energy transition through education, community building, and direct project support.",
+    "relevant_fields": [
+      "NGO",
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2008, it is the world's largest youth-led energy organization with a network of 50,000 young people across 120 countries, and has unlocked significant funding for youth-led clean energy initiatives."
+  },
+  "cfi_2020": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Corporate Finance Institute (CFI) is an online platform that provides finance and banking training and certifications to empower professionals with job-ready skills worldwide.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "CFI was founded in 2016 in Vancouver, Canada. By 2020, it had already grown to serve over 2 million individuals and thousands of organizations globally. It raised a Series B funding round in March 2021, totaling $48M in funding. The acquisition of Macabacus occurred in 2021, after the specified 2020 timeframe."
+  },
+  "second life books & price point_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Second Life Books is an established antiquarian bookseller founded in 1972, specializing in rare and out-of-print books with a focus on literature by and about women, Americana, and social reform.",
+    "relevant_fields": [
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 1972; member of the Antiquarian Booksellers' Association of America (ABAA), the International League of Antiquarian Booksellers (ILAB), and Southern New England Antiquarian Booksellers."
+  },
+  "mcgill law school_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "McGill Law School is Canada's oldest law faculty, globally recognized for its unique 'transsystemic' legal education, integrating civil and common law traditions within its BCL/JD program.",
+    "relevant_fields": [
+      "Consulting",
+      "NGO",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1848, McGill Law School is the oldest law school in Canada. It is noted for its mandatory joint common law (JD) and Quebec civil law (BCL) degree, which allows graduates to practice law across Canada and internationally. The faculty has been ranked among the top law schools worldwide."
+  },
+  "equinox_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Equinox Group is a luxury fitness and lifestyle company operating high-end health clubs, spas, hotels, and digital fitness platforms like SoulCycle and Blink Fitness.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded on September 23, 1991, by the Errico family; acquired SoulCycle in 2011 and launched Blink Fitness the same year; launched Equinox Hotels in 2019; secured approximately $1.8 billion in new capital in March 2024."
+  },
+  "cheffer, mealcare_current": {
+    "industry": "ngo",
+    "tier": "startup",
+    "description": "MealCare is a Canadian non-profit organization that diverts surplus edible food from businesses to food aid partners to combat food waste and insecurity, while its co-founder also leads Cheffer, a startup addressing foodservice supply-chain challenges.",
+    "relevant_fields": [
+      "NGO",
+      "Growth",
+      "SWE",
+      "Product"
+    ],
+    "confidence": 0.9,
+    "notable": "MealCare was co-founded by Milton Calderon Donefer and Sanchit Gupta. Milton Calderon Donefer, the Co-Founder and Executive Director of MealCare, is also the Co-Founder of Cheffer, a startup focused on solving supply-chain and procurement challenges in the foodservice industry. MealCare operates in 8 cities across Canada with over 100 active volunteers and has delivered more than 192,218 meals."
+  },
+  "mckinsey & company_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "McKinsey & Company is a global management consulting firm that provides strategic advice and professional services to corporations, governments, and other organizations worldwide.",
+    "relevant_fields": [
+      "Consulting",
+      "SWE",
+      "Product",
+      "Finance",
+      "NGO"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1926 by James O. McKinsey, it is the oldest and largest of the 'MBB' (McKinsey, Boston Consulting Group, Bain & Company) management consultancies and is considered a Tier 1 firm. McKinsey was a pioneer in hiring recent graduates in 1953 and is known for its 'up-or-out' policy. The firm acquired QuantumBlack in 2015, becoming the first consulting firm to enter the AI space, and adopted generative AI in its consulting toolkit in 2023. It has also faced significant controversy and criminal investigations related to its business practices, including its role in the opioid crisis."
+  },
+  "dps group_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "DPS Group, now Arcadis DPS Group, is a global consultancy, engineering, and construction management company specializing in facilities for the life sciences and semiconductor industries.",
+    "relevant_fields": [
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 1974 in Dublin, Ireland, DPS Group was acquired by Arcadis in December 2022, significantly expanding Arcadis's capabilities in the high-tech industrial manufacturing sectors."
+  },
+  "deloitte_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Deloitte is a global professional services network and one of the Big Four accounting firms, providing audit, consulting, financial advisory, risk advisory, tax, and legal services worldwide.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1845 by William Welch Deloitte; consistently recognized as the most valuable commercial services brand and a top company to work for; generated US$67.2 billion in revenue in FY 2024; acquired Monitor Group in 2013."
+  },
+  "mono_2020": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Mono is an African fintech company founded in 2020 that provides open banking APIs for businesses to access financial data and enable direct bank payments.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in August 2020 by Abdulhamid Hassan and Prakhar Singh. Raised a $500k pre-seed round in September 2020. Accepted into Y Combinator's Winter 2021 batch (announced February 2021). The company was later acquired by Flutterwave in January 2026."
+  },
+  "accenture_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Accenture is a global professional services company that provides a wide range of services and solutions in strategy, consulting, digital, technology, and operations to help clients reinvent and create value.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance",
+      "Growth"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 1989 as Andersen Consulting, it became an independent entity and was renamed Accenture in 2001. The company has made a significant number of acquisitions, totaling 340, with a focus on IT Services, Management Consulting, and Marketing Services, investing an average of over $2 billion annually in acquisitions over the past five years. Accenture is recognized as a leader in various Gartner Magic Quadrant reports for its cloud IT transformation and digital technology and business consulting services. As of Q1 Fiscal 2026, Accenture has approximately 784,000 employees globally and reported revenue of US$69.67 billion in 2025."
+  },
+  "sap_2021": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "SAP is a German multinational software company that is the world's largest vendor of enterprise resource planning (ERP) software, providing solutions for managing core business processes like finance, HR, and supply chain.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded on April 1, 1972, by five former IBM employees: Dietmar Hopp, Hasso Plattner, Claus Wellenreuther, Klaus Tschira, and Hans-Werner Hector. In 2021, SAP acquired AppGyver Oy (no-code development platforms) and Signavio (business process intelligence and management). Also in 2021, SAP took Qualtrics public and launched its \"RISE with SAP\" program."
+  },
+  "https://www.respell.ai/_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Respell AI was a no-code platform that enabled individuals and businesses to design and deploy AI-driven workflows and automations, known as 'Spells'.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2022 by Matthew Rastovac, Respell AI raised $4.75M in seed funding in December 2023, and its team was acquired by Salesforce in early 2024, leading to the shutdown of the standalone Respell product on March 1, 2024."
+  },
+  "microsoft_2021": {
+    "industry": "tech",
+    "tier": "faang",
+    "description": "Microsoft is a multinational technology conglomerate that develops, manufactures, licenses, supports, and sells computer software, consumer electronics, personal computers, and related services, aiming to empower every person and organization to achieve more.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1975 by Bill Gates and Paul Allen, Microsoft is consistently recognized as a 'Big Tech' company. In 2021, Microsoft completed the acquisition of ZeniMax Media for $7.5 billion and announced its intent to acquire Nuance Communications for $19.7 billion. Also in 2021, Microsoft introduced Windows 11 and Windows 365."
+  },
+  "venture studio, looking for cofoudners_current": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "circular impact/regen organics_current": {
+    "industry": "agriculture",
+    "tier": "established",
+    "description": "Regen Organics is an award-winning social enterprise that utilizes a circular economy approach to convert organic waste into regenerative agriculture products like organic fertilizers and insect protein, while also generating carbon credits to foster a climate-resilient agricultural sector.",
+    "relevant_fields": [
+      "Agriculture",
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance",
+      "NGO"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2011 (initially as Sanergy, rebranded to Regen Organics); raised Series A, A2, B, and C funding rounds; founding partner of The Sanergy Collaborative; won the Food Planet Prize in 2020 and 2021; finalist for HRH Prince of Wales' inaugural Earthshot Prize in 2021; winner of BiodiverCities challenge (World Economic Forum); primarily operates in Kenya, though PitchBook lists headquarters in Atlanta, GA."
+  },
+  "silkhaus_2022": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Silkhaus is a Dubai-based proptech platform that provides technology-driven solutions for asset owners to manage and monetize their properties as short-term rentals.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2021, Silkhaus secured a $7.75 million seed funding round in November 2022, which was noted as one of the largest seed rounds in the history of the Gulf region."
+  },
+  "ora-3d products inc._current": {
+    "industry": "other",
+    "tier": "unknown",
+    "description": "The company 'Ora-3D Products Inc.' could not be definitively identified from available public information.",
+    "relevant_fields": [],
+    "confidence": 0.2,
+    "notable": "A company named '3D Products' (also known as 3D Car Care) is a manufacturer of car care and detailing products, founded in 1996 and operating in over fifty countries. This is the closest match found, but it does not include the 'Ora-' prefix."
+  },
+  "university of oxford_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "The University of Oxford is a collegiate research university in Oxford, England, recognized as the oldest university in the English-speaking world and consistently ranked among the top global universities for its teaching and research.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "NGO",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded with evidence of teaching as early as 1096, making it the oldest university in the English-speaking world and the world's second-oldest in continuous operation. It has been ranked first in the Times Higher Education (THE) World University Rankings for nine consecutive years (2017-2025). The university has educated 31 UK Prime Ministers and is associated with 76 Nobel Prize laureates, 4 Fields Medalists, and 6 Turing Award winners as of October 2025. It operates Oxford University Press, the largest university press globally, and the Ashmolean Museum, the world's oldest university museum. Oxford is also known for pioneering university spin-outs, such as Oxford Instruments."
+  },
+  "autonomous control systems laboratory ltd_2022": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Autonomous Control Systems Laboratory Ltd. (ACSL Ltd. as of 2022) is a Japanese company that designs, manufactures, and sells industrial drones and related autonomous control systems for applications such as inspection, logistics, and disaster relief.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Spun off from Chiba University in 2013, the company changed its name to ACSL Ltd. in June 2021. It was listed on the Tokyo Stock Exchange Mothers market (now Growth Market) in December 2018, marking the world's first IPO for a drone manufacturing company. In 2022, ACSL focused on achieving mass production of drones for various applications and was involved in developing Level 4 compliant drones with partners like Japan Post."
+  },
+  "coho_current": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "university of tokyo_2022": {
+    "industry": "other",
+    "tier": "established",
+    "description": "The University of Tokyo is Japan's oldest and most prestigious national research university, offering a comprehensive range of academic disciplines and actively engaging in cutting-edge research.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "NGO",
+      "Consulting",
+      "Agriculture",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1877 as Japan's first national university. In 2022-2023, it was ranked 13th worldwide and 1st nationally by CWUR, and 23rd in the QS World University Rankings. The university has produced 9 Nobel laureates and 16 Japanese Prime Ministers. As of November 2022, it had spawned over 400 startups, mainly in life sciences, hardware, AI, media, and space industries. In June 2022, the university adopted its Statement on Diversity & Inclusion."
+  },
+  "netflix_current": {
+    "industry": "tech",
+    "tier": "faang",
+    "description": "Netflix is an American media company providing a subscription-based streaming service that offers a vast library of films and television series, including award-winning original productions, to a global audience.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded on August 29, 1997, by Reed Hastings and Marc Randolph, Netflix initially operated as a DVD-by-mail rental service before launching its streaming service in 2007. It is consistently ranked among top global companies, appearing on the Fortune 500 and Forbes Global 2000 lists. Netflix has made strategic acquisitions, including Millarworld (comic book publisher) and several gaming studios, and notably announced a definitive agreement in December 2025 to acquire Warner Bros., including its film and television studios, HBO Max, and HBO, from Warner Bros. Discovery for approximately $82.7 billion."
+  },
+  "smartarm robotics_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "smartARM Robotics develops AI-powered bionic prosthetic arms that utilize advanced 3D modeling, artificial intelligence, and machine learning to provide enhanced autonomy and accessibility for amputees.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Robotics Engineer",
+      "Mechanical Engineer",
+      "Computer Scientist"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2019, smartARM's founder, Hamayal Choudhry, won Microsoft's 2018 Imagine Cup, and the company unveiled its first production product in 2023."
+  },
+  "nas academy_2022": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Nas Academy is a Singapore-based edtech platform that empowers creators by offering online courses and training programs focused on digital skills for the creator economy.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2020 by Nuseir Yassin (Nas Daily), Nas Academy raised $12 million in a Series Unknown funding round in July 2022, bringing its total funding to $23 million. In 2021, the company faced controversy in the Philippines regarding a course with tattoo artist Apo Whang-Od."
+  },
+  "flicfit inc._current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Flicfit Inc. develops smart insoles and 3D foot scanning technology that leverages AI to analyze human movement, recommend optimal footwear, and provide health and fitness insights.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2015 by Hirohito Hirohashi. Developed the \"ardi\" smart insole, which achieved crowdfunding success exceeding 20 million JPY and was featured in publications like Nikkei Health and Sankei Shimbun. The company has also conducted joint research, such as with Fujita Health University on gait information and cognitive function."
+  },
+  "sparkmate_2022": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Sparkmate is a Hong Kong-based Hardware Climate Tech Startup Studio that focuses on building hard tech and industrial solutions, including hardware, robotics, and IoT products.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 0.8,
+    "notable": "Founded in 2020 or 2021 in Hong Kong."
+  },
+  "eggbun_2022": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Eggbun Education is a South Korean edtech company that provides a mobile application for learning the Korean language through interactive lessons and a chatbot tutor.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015 by Fernando Moon and Mimi Kim, it has raised $1.5 million in funding from investors including NPX Capital and 500 Global."
+  },
+  "poko_2022": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Poko was a Singapore-based tech startup founded in 2021 that developed a platform to enable local fiat payments for web3 applications.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Poko was part of the Winter 2022 Y Combinator batch and raised its first seed funding round in March 2022. It was later acquired by Torus Labs on October 13, 2023."
+  },
+  "jacobs_2022": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Jacobs is a global technical professional services firm providing a broad range of engineering, design, construction, and consulting solutions to government and private sector clients worldwide.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 1947; consistently ranked No. 1 on Engineering News-Record's Top 500 Design Firms (2018-2022); invested in PA Consulting by Q1 2021; announced a joint venture with Locus Engineering Management and Services Co. in 2022; achieved and maintained carbon neutrality for its operations and business travel from 2020 through 2022."
+  },
+  "reactor school_2022": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Reactor School is an EdTech organization founded in Singapore that provides entrepreneurship education and pre-accelerator programs to youth, helping them turn ideas into startups.",
+    "relevant_fields": [
+      "Product",
+      "Growth",
+      "SWE",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2012; works with over 300 high schools and 60 universities across Asia-Pacific; invests in student-led teams with an average ticket size of SGD 100k."
+  },
+  "gen drones_2022": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "moneylion_2022": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "MoneyLion is a digital financial platform that provides mobile banking, lending, and investment solutions to empower consumers to manage their finances.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "MoneyLion went public via a SPAC merger in September 2021 with a valuation of approximately $2.9 billion, and in February 2022, it acquired Even Financial, an embedded finance marketplace."
+  },
+  "rivian llc_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Rivian Automotive, Inc. is an American electric vehicle manufacturer and automotive technology company focused on producing adventure-focused electric trucks, SUVs, and commercial delivery vans.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2009 by Robert 'RJ' Scaringe, Rivian went public in November 2021 through an IPO that raised approximately $13.5 billion, and was briefly the third most valuable automobile company globally. It acquired a former Mitsubishi manufacturing plant in Normal, Illinois in 2017, which serves as its primary North American production facility. Notable investments include those from Amazon, which also placed an order for 100,000 electric delivery vans. In 2024, Rivian announced a partnership with Volkswagen Group, involving a potential investment of up to $5 billion, to develop next-generation electrical architecture and software. The company was also recognized on TIME's List of 100 Most Influential Companies in 2022."
+  },
+  "https://www.getslate.ai/_current": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "pettable_2022": {
+    "industry": "other",
+    "tier": "startup",
+    "description": "Pettable is an online platform that provides services for obtaining Emotional Support Animal (ESA) letters and psychiatric service dog (PSD) training, connecting individuals with licensed mental health professionals.",
+    "relevant_fields": [
+      "Product",
+      "Growth",
+      "SWE"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2020 by Doug Reffue and Breanden Beneschott, the company was unfunded and had an employee count of 3 as of December 31, 2022; its U.S. legal entity, PETTABLE, INC., was listed as 'Deadpooled' at that time."
+  },
+  "n+1 analytics_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "N+1 Analytics utilizes big data, smart trading algorithms, and AI-driven insights to analyze blockchain markets and assist individuals and firms in making informed cryptocurrency investment decisions.",
+    "relevant_fields": [
+      "SWE",
+      "Finance",
+      "Product",
+      "Data Science"
+    ],
+    "confidence": 0.8,
+    "notable": "Founded by Dr. Peter White and Dr. Sandy Green; employs a '3C approach' (Computational, Capital, and Culture) to cryptocurrency investment; offers a free biweekly newsletter called N+1 Insights."
+  },
+  "equalocean \u4ebf\u6b27\u56fd\u9645_2022": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "EqualOcean is an investment research and information service provider that offers insights into China's technology and industrial innovation, assisting Chinese companies in global expansion and helping international entities understand the Chinese market.",
+    "relevant_fields": [
+      "Consulting",
+      "Finance",
+      "Growth",
+      "Product"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in October 2018, EqualOcean operates globally with offices in China and the US, and collaborates with major data providers like Factiva and Refinitiv."
+  },
+  "everest carbon_2023": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Everest Carbon is a climate technology startup specializing in developing innovative sensor technology for real-time measurement and verification of carbon removal through Enhanced Rock Weathering.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Agriculture",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in December 2022, Everest Carbon secured initial accelerator/incubator funding in 2023 and developed the world's first real-time, in-field alkalinity sensor for Enhanced Rock Weathering."
+  },
+  "st. regis hotels_2023": {
+    "industry": "other",
+    "tier": "established",
+    "description": "St. Regis Hotels & Resorts is a multinational luxury hotel chain renowned for its bespoke service and timeless elegance, operating globally as part of Marriott International's portfolio.",
+    "relevant_fields": [
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "The original St. Regis New York hotel was founded in 1904 by John Jacob Astor IV and pioneered in-room telephones. The St. Regis brand was officially launched in 1998 by Starwood Hotels and Resorts and was acquired by Marriott International in 2016. It is also notable for the creation of the Bloody Mary cocktail."
+  },
+  "stackt market, cansbridge fellowship, lyv events_current": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "bounce_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Bounce is a platform that partners with local businesses to provide convenient luggage and package storage solutions for travelers and residents globally.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Operations"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2017, Bounce raised a $12 million Series A round in 2025 led by Andreessen Horowitz and operates in over 7,000 locations across 40 countries."
+  },
+  "ember bazaar, vuntec_current": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.5,
+    "notable": null
+  },
+  "degroote commerce society, gujral finance inc._current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Gujral Financiers and Traders Limited is an active Indian public unlisted company, incorporated in 1980, primarily engaged in security dealing activities and financial intermediation.",
+    "relevant_fields": [
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Incorporated on August 7, 1980."
+  },
+  "tokyo institute of technology_2023": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Tokyo Institute of Technology was Japan's premier national research university specializing in science and engineering, recognized for its high-quality education and cutting-edge research.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded as the Tokyo Vocational School in 1881. It was a Designated National University and a Top Type university of the Top Global University Project by the Japanese government. In 2023, it was ranked 55th in the QS World University Rankings and 33rd globally for employable graduates in 2023-2024. The institution merged with Tokyo Medical and Dental University on October 1, 2024, to establish the Institute of Science Tokyo."
+  },
+  "mckinsey (2024 start)_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "McKinsey & Company is an American multinational strategy and management consulting firm providing professional services to corporations, governments, and other organizations worldwide.",
+    "relevant_fields": [
+      "Consulting",
+      "Finance",
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1926 by James O. McKinsey, it is the oldest and largest of the 'MBB' (McKinsey, BCG, Bain) management consultancies and is consistently recognized as the world's most prestigious consulting firm. McKinsey pioneered the hiring of recent graduates and implemented the 'up-or-out' policy. Its alumni network includes founders of numerous unicorns and leaders of many Fortune 500 companies. The firm also helped create the barcode in 1970."
+  },
+  "impact/\u7f8e\u8baf_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "iMpact/\u7f8e\u8baf is an international brand and business consulting group headquartered in New York City, dedicated to empowering Chinese enterprises to explore new overseas markets by providing global brand communication solutions.",
+    "relevant_fields": [
+      "Consulting",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2020, iMpact/\u7f8e\u8baf has global offices in New York, Shenzhen, Toronto, and Singapore. The company received strategic investment from China's leading PR company, \u8054\u534e\u76db\u4e16\u4f20\u64ad\u96c6\u56e2 (Lianhua Shengshi Communication Group). Its founder and CEO is Chris Pereira (\u5f6d\u5bb6\u8363), who previously served as a senior director at Huawei. The company reports a 67% annual revenue growth rate and over 230 signed clients."
+  },
+  "tuuli_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Tuuli is an integrated platform and AI co-pilot that automates tedious CAD tasks and streamlines material data discovery and management for architects and engineers in the AEC industry.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2022, Tuuli is a funded company backed by Ripple Ventures."
+  },
+  "shl medical_2023": {
+    "industry": "other",
+    "tier": "established",
+    "description": "SHL Medical is a global leader in the design, development, and manufacturing of advanced drug delivery systems, including autoinjectors, pen injectors, and inhalers.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 1989. Acquired Swiss patch injector company Weibel CDS in March 2020. Employs over 5,000 people globally. Works with the majority of the world's top 25 largest pharmaceutical companies. In 2023, the company was building a new, fully automated manufacturing site in North Charleston, South Carolina, which was set to open in 2024. It is referred to as 'Billionaire-Owned SHL Medical'."
+  },
+  "simulacra synthetic data_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Simulacra Synthetic Data Studio develops an AI-powered platform for real-time synthetic data generation and causal scenario modeling, primarily for consumer packaged goods (CPG) firms.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2023, the company raised $750K in a Seed Round on February 7, 2025, and was featured as a 'Company to Watch in 2025' by StartUs Insights."
+  },
+  "moelis & company_current": {
+    "industry": "finance",
+    "tier": "established",
+    "description": "Moelis & Company is a global independent investment bank that provides financial advisory services, including mergers and acquisitions, recapitalizations, and restructurings, to corporations, governments, and financial sponsors worldwide.",
+    "relevant_fields": [
+      "Finance",
+      "Consulting",
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2007 by Ken Moelis and partners. The firm went public in April 2014 and is traded on the NYSE (MC). Moelis & Company has advised on over $4 trillion in transactions since its inception, becoming a top 10 ranked M&A advisor in the US within its first year. It is recognized for its independent investment banking model, which aims to provide unconflicted strategic advice."
+  },
+  "flicfit_2023": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Flicfit develops smart insoles and 3D foot scanning technology utilizing AI to analyze foot movement data for shoe recommendations, health monitoring, and footwear manufacturing.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015 by Hirohito Hirohashi. Developed the smart insole 'ardi' and launched the experimental sneaker brand 'REDLIST' in February 2023. As of September 2023, Flicfit holds 6 patents, with 2 granted. The company had a capital of 315,012,450 JPY as of August 31, 2023, and is backed by venture capital, including Apollo Capital (Japan)."
+  },
+  "curvegrid_2023": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Curvegrid is a blockchain technology company based in Tokyo, Japan, providing the MultiBaas platform for developing decentralized applications and offering blockchain consulting services.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2017 in Tokyo, Japan, by William Metcalfe and Jeff Wentworth. It received funding from investors including Chiba Dojo, Plug and Play Tech Center, Recruit Strategic Partners, Shizen Capital, and Algorand Foundation. Curvegrid won the Consensys Academy Award and was the inaugural recipient of the Impact in International Excellence award from the University of Waterloo. The company is also involved in building Japan Smart Chain (JSC), Japan's sovereign Layer 1 blockchain."
+  },
+  "vflowtech_2023": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "VFlowTech is a Singapore-based company that develops and manufactures vanadium-based redox flow batteries for long-duration, sustainable energy storage solutions.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Spun off from Nanyang Technological University (NTU), Singapore in 2018; raised US$10 million in Series A funding in February 2023; won 'Most Innovative Solution' at the ENTICE Challenge in December 2023."
+  },
+  "gran systems_2023": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Gran Systems is a Taiwan-based technology company that provides system integration, design, and manufacturing solutions primarily for the global new space industry, alongside offerings for the semiconductor and medical equipment sectors.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2008 and headquartered in Zhongli, Taiwan, Gran Systems has contributed to space missions, including the 2022 CRS-26 mission on the International Space Station with their CubeSats."
+  },
+  "edubeyond_current": {
+    "industry": "ngo",
+    "tier": "startup",
+    "description": "EduBeyond is an unfunded Vancouver-based non-profit organization founded in 2020, focused on developing an AI platform to provide online K-12 tutoring and minimize global educational disparity.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "NGO"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2020 by Alec Shi; operates as an AI platform offering learning solutions; currently unfunded; pursuing B2G and B2B models, including negotiations with the Indonesian government."
+  },
+  "moreloop_2023": {
+    "industry": "other",
+    "tier": "startup",
+    "description": "Moreloop is a Thai social enterprise that operates an online marketplace for surplus fabrics and upcycles textile waste into new products to promote a circular economy in the fashion industry.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2018 by Amorpol Huvanandana and Thamonwan Virodchaiyan. The company utilizes a two-pronged strategy involving an online marketplace for surplus fabrics and the upcycling of these materials into new products. Moreloop received funds for marketing from the Ministry of Higher Education, Science, Research, and Innovation in 2023. Since its founding, it has upcycled 60,000 kgs of fabric, preventing over 900,000 kgs of CO2 emissions."
+  },
+  "strive math_2023": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Strive Math is a Singapore-based education technology company that provides an online coding and math school for kids aged 8-16, aiming to redefine STEM education globally through coding.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2020 by Tamir Shklaz and Pulkit Agarwal; raised a $1.3 million seed round in February 2023 led by Y Combinator; Pulkit Agarwal is a Stanford alumnus and Forbes 30 Under 30 lister."
+  },
+  "singapore management university_2023": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Singapore Management University (SMU) is a premier publicly funded private university in Singapore, internationally recognized for its world-class research and distinguished teaching, particularly in the fields of business, management, and social sciences.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance",
+      "NGO"
+    ],
+    "confidence": 1.0,
+    "notable": "Established in 2000, SMU is the third oldest autonomous university in Singapore and is triple accredited by AACSB, EQUIS, and AMBA. It was the first university in Asia to be accredited as an Ashoka Changemaker Campus and the first in Singapore to implement community service as a graduation requirement. In 2023, SMU's School of Computing & Information Systems was ranked 2nd in the world and 1st in Singapore for Software Engineering research output. The university's SMU-X program also won two 2023 QS Reimagine Education Awards."
+  },
+  "curvegrid_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Curvegrid is a Tokyo-based blockchain technology company providing a middleware platform (MultiBaas) and consulting services for building and scaling decentralized applications and digital asset solutions.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2017 by William Metacalfe and Jeff Wentworth, Curvegrid is the exclusive technology partner for Japan Smart Chain (JSC), Japan's sovereign Layer 1 blockchain."
+  },
+  "dairy queen_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "Dairy Queen is an American multinational fast food restaurant chain and franchisor known for its soft-serve ice cream and hot food items.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 1940; acquired by Berkshire Hathaway in 1998 for $585 million; acquired Orange Julius in 1987; introduced the Blizzard\u00ae Treat in 1985; operates over 7,800 restaurants in more than 20 countries."
+  },
+  "g-space inc.,_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "G-Space Inc. is a platform specializing in microgravity R&D and in-space design, offering an end-to-end Software-as-a-Service (SaaS) AI-powered platform called ATOM\u2122 for optimizing materials and manufacturing in space.",
+    "relevant_fields": [
+      "SWE",
+      "Product"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2019 by Ioana Cozmuta, G-Space Inc. has received NSF and NASA SBIR grants and has engaged with major players in the low Earth orbit sector like Axiom and Blue Origin."
+  },
+  "https://www.regenorganics.co/_current": {
+    "industry": "agriculture",
+    "tier": "established",
+    "description": "Regen Organics is an award-winning social venture that uses green technologies and a circular economy model to convert organic waste from urban areas into regenerative agricultural products like insect-based protein and organic fertilizers, while also offsetting carbon emissions.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Agriculture",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founding partner of The Sanergy Collaborative; operational since 2011; operates the largest organics recycling plant in East Africa; Winner of the Food Planet Prize (2020); Finalist for the Earthshot Prize (2021); Winner of BiodiverCities challenge (World Economic Forum); sells carbon credits through traditional and on-chain markets."
+  },
+  "tesla_current": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Tesla, Inc. designs, manufactures, and sells electric vehicles, battery energy storage, solar panels, and related products and services, with a strategic focus on artificial intelligence and robotics.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in 2003 by Martin Eberhard and Marc Tarpenning, with Elon Musk becoming CEO in 2008. Tesla acquired SolarCity in 2016, and other companies like Hibar Systems and DeepScale in 2019 to enhance battery manufacturing and autonomous driving technology. The company became the world's most valuable automaker by market capitalization. Tesla is also heavily investing in AI and robotics, with ambitions for Optimus robots and robotaxis."
+  },
+  "flicfit_2024": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Flicfit is a Japanese wearable tech company that develops smart insoles and 3D foot scanning technology to analyze human motion data for personalized shoe recommendations, health management, and various data-driven solutions.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2015 by Hirohito Hirohashi. Developed the 'ardi' smart insole, which achieved significant crowdfunding success. Received investment from Apollo Capital (Japan) and lists Japan Tobacco Inc. as a major shareholder. Developed 3D foot scanning and shoe internal measurement devices, and launched the 'REDLIST' sneaker brand in 2023. Selected for the NEDO SBIR promotion program and TOKYO Strategic Innovation Promotion Project."
+  },
+  "synertree_current": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "SynerTree is an arboricultural consulting company based in Sydney, NSW, Australia, providing AQF-5 certified arborist reports, tree risk assessments, and tree management plans.",
+    "relevant_fields": [
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Provides AQF-5 certified arborist reports, specializing in DA tree reports, tree risk assessments, tree surveys, tree assessments, and compliance for development projects. Their team is licensed to use the Quantified Tree Risk Assessment (QTRA) or Tree Risk Assessment Qualification (TRAQ) systems. Their motto is 'We Represent the Trees'."
+  },
+  "deco, innoco_current": {
+    "industry": "other",
+    "tier": "established",
+    "description": "DECO is a premier engineering company based in Dubai, renowned for its extensive EPC services, spare parts trading, and hands-on training programs.",
+    "relevant_fields": [
+      "SWE",
+      "Consulting",
+      "Other (Engineering, Project Management, Technical Training)"
+    ],
+    "confidence": 0.7,
+    "notable": "The name 'Innoco' does not clearly correspond to a single company in search results. It is likely a misspelling of 'Innovo Group,' which is an industry leader in construction and innovation across the built environment, specializing in design, engineering, construction, development, and infrastructure financing of major real estate projects across four continents. Multiple distinct companies are also found under the name 'Deco' or 'Deco Group.' DECO (Dubai) has over 20 years of experience and has completed more than 400 complex projects."
+  },
+  "bookdoc_2025": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "BookDoc is a digital healthcare platform that connects patients with healthcare professionals for appointment booking and offers integrated health, wellness, and medical tourism solutions.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2015 by Joel Neoh Eu-Jin and Dato Chevy Beh; recognized as the first healthcare online platform in Malaysia to provide such services; received multiple regional and international awards for innovation and excellence in digital healthcare; appointed by Malaysia's Ministry of Health for vaccination drives and partnered for COVID-19 and mental health webinars in 2020."
+  },
+  "seoulz / creative tokyo_2023": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "axelspace_2025": {
+    "industry": "tech",
+    "tier": "established",
+    "description": "Axelspace is a Japanese space venture company that develops, manufactures, and operates microsatellites for Earth observation imagery and offers a one-stop satellite mission service called AxelLiner.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 1.0,
+    "notable": "Axelspace Holdings Corporation was listed on the Tokyo Stock Exchange Growth Market on August 13, 2025. In 2025, the firm became the first Japanese private company to be accepted as an Associate member of the global Group on Earth Observations (GEO). By August 2025, the company had developed and operated 11 microsatellites. Axelspace has raised a total funding of $107M, with its latest Series D round of $43.8M (approximately JPY 6.24 billion) completed in December 2023."
+  },
+  "shibuya start-up support_2025": {
+    "industry": "consulting",
+    "tier": "established",
+    "description": "Shibuya Start-Up Support is a Shibuya City Office initiative providing comprehensive services, resources, and a startup visa program to global founders and startups establishing and growing businesses in Japan.",
+    "relevant_fields": [
+      "Consulting",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2020 as part of Shibuya City's Global Hub City program, it is led by the Shibuya City Office and offers a unique startup visa program for foreign entrepreneurs; in 2025, it welcomed new shareholders and participated in significant events like IVS Kyoto and Global Startup EXPO."
+  },
+  "amazon_current": {
+    "industry": "tech",
+    "tier": "faang",
+    "description": "Amazon is a multinational technology company engaged in e-commerce, cloud computing, online advertising, digital streaming, and artificial intelligence.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded on July 5, 1994, by Jeff Bezos as an online bookstore. Major acquisitions include Whole Foods Market ($13.7 billion in 2017), MGM Studios ($8.5 billion in 2021/2022), Zoox ($1.2 billion in 2020), and iRobot ($1.7 billion). A significant portion of its operating profits comes from Amazon Web Services (AWS), its cloud computing division. Amazon is also emerging as a leader in generative artificial intelligence (GenAI) with its Bedrock platform."
+  },
+  "amptalk\u682a\u5f0f\u4f1a\u793e_2025": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Amptalk\u682a\u5f0f\u4f1a\u793e is a B2B sales enablement tech company that provides AI-powered tools for call and negotiation analysis, sales training, and CRM integration to enhance sales productivity and digital transformation.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.95,
+    "notable": "Founded in May 2020, Amptalk raised a cumulative 1.4 billion JPY in funding by late 2024, including a 1 billion JPY Series A round. In 2025, they launched the AI-powered sales role-playing tool 'amptalk coach,' released a new AI feature for 'amptalk analysis' to automate Salesforce updates, and hosted the 'Next Enablers 2025 Autumn' conference on generative AI in sales."
+  },
+  "baskit_2025": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Baskit is an Indonesia-based technology company that provides a cloud-native platform offering supply chain distribution solutions, digital tools, and financing for wholesalers and distributors in emerging markets.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Founded in 2022 in Jakarta, Indonesia, by Yann Schuermans, Yasser Arafat Akhmad, and Yoonjung Yi, Baskit raised $6.58M in total funding by 2025 and achieved profitability in 2024, focusing on building a modular ERP and embedded finance stack."
+  },
+  "wave company_2025": {
+    "industry": "finance",
+    "tier": "unicorn",
+    "description": "Wave Mobile Money is an African fintech company that provides affordable mobile money services across West Africa, aiming to drive financial inclusion.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Became Francophone Africa's first unicorn in 2021 with a $1.7 billion valuation; raised $137 million in debt funding in mid-2025 to expand operations; founded in 2018 by Drew Durbin and Lincoln Quirk; operates with a low-fee model offering free deposits and withdrawals."
+  },
+  "curaators_2025": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "swees_2025": {
+    "industry": "other",
+    "tier": "startup",
+    "description": "Swees Plant Based Foods Co., Ltd. is a company that manufactures and sells plant-based food products, including 'Swees Cheese Toasties'.",
+    "relevant_fields": [
+      "Product",
+      "Growth",
+      "Finance"
+    ],
+    "confidence": 0.9,
+    "notable": null
+  },
+  "wedy app_current": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Wedy App is an online marketplace and booking platform that helps engaged couples plan and book wedding services and packages with transparent pricing.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth"
+    ],
+    "confidence": 0.9,
+    "notable": "Featured on Shark Tank (Season 15, Episode 20) and conducted the first-ever wedding on the show, officiated by Kevin O'Leary; backed by Techstars; founded in 2019."
+  },
+  "3sisters_2025": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  },
+  "happily.ai_2025": {
+    "industry": "tech",
+    "tier": "startup",
+    "description": "Happily.ai is an AI-powered employee engagement and performance intelligence platform that helps organizations gain real-time visibility into team health, focus, and progress to build high-performing teams.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Growth",
+      "Consulting"
+    ],
+    "confidence": 0.9,
+    "notable": "Founded in 2017, it is an MIT-founded people analytics company based in Bangkok, Thailand, and as of 2025, it had not yet raised any funding rounds."
+  },
+  "national yang ming chiao tung university_2025": {
+    "industry": "other",
+    "tier": "established",
+    "description": "National Yang Ming Chiao Tung University is a public research university in Taiwan, established in 2021 through a merger, focusing on interdisciplinary innovation in AI, semiconductors, biomedicine, smart healthcare, and sustainability.",
+    "relevant_fields": [
+      "SWE",
+      "Product",
+      "Consulting",
+      "Finance"
+    ],
+    "confidence": 1.0,
+    "notable": "Established on February 1, 2021, through the merger of National Yang Ming University and National Chiao Tung University, it was ranked 219th globally in the 2025 QS World University Rankings and 41st globally in the 2025 Times Higher Education (THE) Impact Rankings. The university maintains strong ties with Taiwan's tech industry, including companies like TSMC and MediaTek. In October 2024, an alumnus donated NT$1.2 billion ($39 million) worth of medical equipment for advanced cancer therapy."
+  },
+  "cormis_2025": {
+    "industry": "unknown",
+    "tier": "unknown",
+    "description": "",
+    "relevant_fields": [],
+    "confidence": 0.0,
+    "notable": null
+  }
+}
