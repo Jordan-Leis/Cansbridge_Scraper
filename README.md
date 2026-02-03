@@ -8,7 +8,6 @@ A powerful web application to find and connect with Cansbridge alumni in your ta
 - **LLM-Powered Classification**: Gemini AI accurately identifies alumni in your field
 - **FAANG & Startup Detection**: Automatically highlights alumni at top companies
 - **Personalized Emails**: AI-generated custom outreach messages
-- ** Beautiful Web Interface**: Modern, responsive design
 - **Free Tier Optimized**: Works with free Gemini API (rate limiting built-in)
 - **Generalizable**: Easily configure for SWE, Growth, Agriculture, Product, etc.
 
